@@ -26,6 +26,9 @@ jobs:
         working-directory: video-studio
         run: npm ci
 
+      - name: Install ffmpeg/ffprobe
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
       - name: Prepare & verify assets and cues.json
         working-directory: video-studio
         run: node scripts/prepare_assets.mjs --strict
@@ -112,6 +115,7 @@ jobs:
 
       - name: Download master WAV from release
         run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
           TAG="${{ github.event.inputs.release_tag || 'assets-v1' }}"
           gh release download "$TAG" --repo "${{ github.repository }}" --pattern "Class 6 normalised .WAV" --dir .
 
