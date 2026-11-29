@@ -107,6 +107,9 @@ if (fs.existsSync(TIMELINE_PATH)) {
   const missing = [];
   for (const scene of cues.scenes ?? []) {
     for (const shot of scene.shots ?? []) {
+      if (shot.assetType === 'geometric_pattern') {
+        continue;
+      }
       const key = (shot.assetKey || '').replace(/^\/+/, '');
       if (!manifest[key]) {
         missing.push(`${scene.id}: ${shot.assetType}:${key}`);

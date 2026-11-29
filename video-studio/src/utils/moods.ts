@@ -132,28 +132,28 @@ const MOOD_PRESETS: Record<string, MoodProfile> = {
 export function resolveMoodProfile(rawMood: string | undefined, sceneId?: string): MoodProfile {
   const key = `${rawMood ?? ''} ${sceneId ?? ''}`.toLowerCase();
 
-  if (key.includes('summit') || key.includes('triumph') || key.includes('s10') || key.includes('sunrise')) {
+  if (key.includes('summit') || key.includes('triumph') || key.includes('flag') || key.includes('sunrise')) {
     return MOOD_PRESETS.summit_sunrise;
   }
-  if (key.includes('everest') || key.includes('blizzard') || key.includes('icy') || key.includes('snow') || key.includes('s09')) {
+  if (key.includes('everest_icy') || key.includes('everest_climb') || key.includes('blizzard') || key.includes('icy') || key.includes('snow')) {
     return MOOD_PRESETS.everest_icy;
   }
-  if (key.includes('poetry') || key.includes('ember') || key.includes('fierce') || key.includes('s05') || key.includes('s08')) {
+  if (key.includes('poetry') || key.includes('ember') || key.includes('fierce') || key.includes('crutches') || key.includes('dont_give_up')) {
     return MOOD_PRESETS.poetry_ember;
   }
-  if (key.includes('hospital') || key.includes('doctor') || key.includes('teal') || key.includes('s04')) {
+  if (key.includes('hospital') || key.includes('doctor') || key.includes('teal')) {
     return MOOD_PRESETS.hospital_teal;
   }
-  if (key.includes('night') || key.includes('robber') || key.includes('storm') || key.includes('tragedy') || key.includes('sad') || key.includes('s03')) {
+  if (key.includes('night') || key.includes('robber') || key.includes('accident') || key.includes('storm') || key.includes('tragedy') || key.includes('sad')) {
     return MOOD_PRESETS.night_storm;
   }
-  if (key.includes('train') || key.includes('journey') || key.includes('sapna') || key.includes('s02')) {
+  if (key.includes('train') || key.includes('journey') || key.includes('geometric') || key.includes('scenery') || key.includes('sapna')) {
     return MOOD_PRESETS.journey_golden;
   }
-  if (key.includes('training') || key.includes('grit') || key.includes('s07')) {
+  if (key.includes('training') || key.includes('grit') || key.includes('arunima_pictures')) {
     return MOOD_PRESETS.training_grit;
   }
-  if (key.includes('home') || key.includes('warm') || key.includes('amber') || key.includes('s01') || key.includes('s06')) {
+  if (key.includes('home') || key.includes('warm') || key.includes('amber')) {
     return MOOD_PRESETS.warm_home;
   }
 

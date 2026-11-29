@@ -12,6 +12,7 @@ import {
 } from 'remotion';
 import { ShotCue } from '../types/timeline';
 import { MoodProfile } from '../utils/moods';
+import { GeometricPattern } from './GeometricPattern';
 
 interface AssetInfo {
   path: string;
@@ -164,7 +165,13 @@ export const SceneMotion: React.FC<SceneMotionProps> = ({
         transform: whipOffsetX !== 0 ? `translate3d(${whipOffsetX}px, 0, 0)` : undefined,
       }}
     >
-      {!hasAsset ? (
+      {shot.assetType === 'geometric_pattern' ? (
+        <GeometricPattern
+          variant={shot.assetKey}
+          durationFrames={safeDuration}
+          mood={mood}
+        />
+      ) : !hasAsset ? (
         <AbsoluteFill
           style={{
             background: 'radial-gradient(circle at 50% 45%, #192231 0%, #090c12 100%)',

@@ -6,53 +6,53 @@
     {
       "id": "scene_01_home",
       "startSec": 0.0,
-      "endSec": 60.2,
+      "endSec": 58.0,
       "mode": "ai_convo",
       "mood": "warm_home",
       "shots": [
         {
           "startSec": 0.0,
-          "endSec": 10.1,
+          "endSec": 9.8,
           "assetType": "ai_scene",
           "assetKey": "s01_home_packing",
           "cameraMotion": "push_in",
           "transitionIn": "dip_black"
         },
         {
-          "startSec": 10.1,
-          "endSec": 17.2,
+          "startSec": 9.8,
+          "endSec": 16.8,
           "assetType": "ai_scene",
           "assetKey": "s01_arunima_playful",
           "cameraMotion": "pan_right",
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 17.2,
-          "endSec": 22.8,
+          "startSec": 16.8,
+          "endSec": 22.3,
           "assetType": "ai_scene",
           "assetKey": "s01_maa_tiffin_cu",
           "cameraMotion": "push_in",
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 22.8,
-          "endSec": 27.3,
+          "startSec": 22.3,
+          "endSec": 26.8,
           "assetType": "ai_scene",
           "assetKey": "s01_maa_doorway_advice",
           "cameraMotion": "pull_out",
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 27.3,
-          "endSec": 41.8,
+          "startSec": 26.8,
+          "endSec": 41.2,
           "assetType": "ai_scene",
           "assetKey": "s01_home_hug",
           "cameraMotion": "ken_burns",
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 41.8,
-          "endSec": 60.2,
+          "startSec": 41.2,
+          "endSec": 58.0,
           "assetType": "ai_scene",
           "assetKey": "s01_arunima_hope",
           "cameraMotion": "drift_up",
@@ -111,37 +111,34 @@
       ]
     },
     {
-      "id": "scene_02_train_journey",
-      "startSec": 60.2,
-      "endSec": 130.0,
-      "mode": "yt_video",
+      "id": "scene_02_geometric_pattern",
+      "startSec": 58.0,
+      "endSec": 127.0,
+      "mode": "kinetic_poetry",
       "mood": "journey_golden",
       "shots": [
         {
-          "startSec": 60.2,
-          "endSec": 84.0,
-          "assetType": "yt_clip",
-          "assetKey": "train_scenic_01",
-          "cameraMotion": "push_in",
-          "clipStartSec": 0,
+          "startSec": 58.0,
+          "endSec": 81.0,
+          "assetType": "geometric_pattern",
+          "assetKey": "geo_mandala",
+          "cameraMotion": "steady",
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 84.0,
-          "endSec": 107.0,
-          "assetType": "yt_clip",
-          "assetKey": "train_scenic_02",
+          "startSec": 81.0,
+          "endSec": 104.0,
+          "assetType": "geometric_pattern",
+          "assetKey": "geo_lattice",
           "cameraMotion": "steady",
-          "clipStartSec": 0,
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 107.0,
-          "endSec": 130.0,
-          "assetType": "yt_clip",
-          "assetKey": "train_scenic_01",
+          "startSec": 104.0,
+          "endSec": 127.0,
+          "assetType": "geometric_pattern",
+          "assetKey": "geo_prism",
           "cameraMotion": "steady",
-          "clipStartSec": 2,
           "transitionIn": "crossfade"
         }
       ],
@@ -150,7 +147,7 @@
           "startSec": 60.5,
           "endSec": 68.5,
           "primaryText": "बावरा मन देखने चला एक सपना",
-          "secondaryText": "11 APRIL 2011 • PADMAVATI EXPRESS",
+          "secondaryText": "11 APRIL 2011 • DREAMS IN MOTION",
           "style": "title_slam"
         },
         {
@@ -170,86 +167,28 @@
       ]
     },
     {
-      "id": "scene_03_robbery",
-      "startSec": 130.0,
-      "endSec": 248.4,
-      "mode": "hybrid",
-      "mood": "night_storm",
+      "id": "scene_03_moving_scenery",
+      "startSec": 127.0,
+      "endSec": 172.0,
+      "mode": "yt_video",
+      "mood": "journey_golden",
       "shots": [
         {
-          "startSec": 130.0,
-          "endSec": 141.7,
+          "startSec": 127.0,
+          "endSec": 150.0,
           "assetType": "yt_clip",
-          "assetKey": "volleyball_action_01",
-          "cameraMotion": "steady",
-          "clipStartSec": 0,
-          "transitionIn": "whip"
-        },
-        {
-          "startSec": 141.7,
-          "endSec": 147.0,
-          "assetType": "ai_scene",
-          "assetKey": "s03_train_window_night",
+          "assetKey": "train_scenic_01",
           "cameraMotion": "push_in",
-          "transitionIn": "whip"
-        },
-        {
-          "startSec": 147.0,
-          "endSec": 153.3,
-          "assetType": "ai_scene",
-          "assetKey": "s03_robbers_aisle_shadows",
-          "cameraMotion": "dramatic_zoom",
-          "transitionIn": "cut"
-        },
-        {
-          "startSec": 153.3,
-          "endSec": 159.5,
-          "assetType": "ai_scene",
-          "assetKey": "s03_arunima_chain_defiance",
-          "cameraMotion": "push_in",
-          "transitionIn": "cut"
-        },
-        {
-          "startSec": 159.5,
-          "endSec": 165.1,
-          "assetType": "ai_scene",
-          "assetKey": "s03_train_robbers",
-          "cameraMotion": "dramatic_zoom",
-          "transitionIn": "cut"
-        },
-        {
-          "startSec": 165.1,
-          "endSec": 176.9,
-          "assetType": "ai_scene",
-          "assetKey": "s03_train_fall_silhouette",
-          "cameraMotion": "dramatic_zoom",
-          "transitionIn": "cut"
-        },
-        {
-          "startSec": 176.9,
-          "endSec": 201.0,
-          "assetType": "yt_clip",
-          "assetKey": "train_night_01",
-          "cameraMotion": "steady",
-          "clipStartSec": 0,
-          "transitionIn": "dip_black"
-        },
-        {
-          "startSec": 201.0,
-          "endSec": 225.0,
-          "assetType": "yt_clip",
-          "assetKey": "tracks_fast_01",
-          "cameraMotion": "steady",
           "clipStartSec": 0,
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 225.0,
-          "endSec": 248.4,
+          "startSec": 150.0,
+          "endSec": 172.0,
           "assetType": "yt_clip",
-          "assetKey": "train_night_01",
+          "assetKey": "train_scenic_02",
           "cameraMotion": "steady",
-          "clipStartSec": 1,
+          "clipStartSec": 0,
           "transitionIn": "crossfade"
         }
       ],
@@ -258,12 +197,12 @@
           "startSec": 136.2,
           "endSec": 141.5,
           "primaryText": "आज की तुम्हारी प्रैक्टिस कैसी हुई? — अरे, आज तो बहुत मज़ा आया!",
-          "secondaryText": "FLASHBACK: On the volleyball court",
+          "secondaryText": "FLASHBACK: Memories on the Padmavati Express",
           "style": "subtitle_clean"
         },
         {
-          "startSec": 141.8,
-          "endSec": 153.0,
+          "startSec": 142.2,
+          "endSec": 152.8,
           "primaryText": "ऐ चल निकाल! जो भी तेरे पास है सब कुछ निकाल!",
           "secondaryText": "ROBBERS AMBUSH THE SLEEPER COACH",
           "style": "dialogue_punch",
@@ -278,7 +217,7 @@
         },
         {
           "startSec": 165.8,
-          "endSec": 170.0,
+          "endSec": 171.2,
           "primaryText": "तूने मुझे थप्पड़ मारा?! फेंक दे इसे ट्रेन के नीचे!",
           "secondaryText": "THE FATAL NIGHT ON THE TRACKS",
           "style": "dialogue_punch",
@@ -287,49 +226,108 @@
       ]
     },
     {
-      "id": "scene_04_hospital",
-      "startSec": 248.4,
-      "endSec": 290.0,
-      "mode": "ai_convo",
-      "mood": "hospital_teal",
+      "id": "scene_04_train_accident",
+      "startSec": 172.0,
+      "endSec": 246.0,
+      "mode": "hybrid",
+      "mood": "night_storm",
       "shots": [
         {
-          "startSec": 248.4,
-          "endSec": 266.5,
+          "startSec": 172.0,
+          "endSec": 179.0,
           "assetType": "ai_scene",
-          "assetKey": "s04_hospital_doctor",
+          "assetKey": "s03_train_fall_silhouette",
+          "cameraMotion": "dramatic_zoom",
+          "transitionIn": "cut"
+        },
+        {
+          "startSec": 179.0,
+          "endSec": 197.0,
+          "assetType": "yt_clip",
+          "assetKey": "tracks_fast_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "whip"
+        },
+        {
+          "startSec": 197.0,
+          "endSec": 213.0,
+          "assetType": "ai_scene",
+          "assetKey": "s03_accident_tracks_aftermath",
           "cameraMotion": "pull_out",
           "transitionIn": "dip_black"
         },
         {
-          "startSec": 266.5,
-          "endSec": 271.5,
+          "startSec": 213.0,
+          "endSec": 230.0,
           "assetType": "ai_scene",
-          "assetKey": "s04_doctor_gentle_news",
+          "assetKey": "s03_injured_arunima_tracks",
           "cameraMotion": "push_in",
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 271.5,
-          "endSec": 276.0,
+          "startSec": 230.0,
+          "endSec": 246.0,
           "assetType": "ai_scene",
-          "assetKey": "s04_maa_weeping_bedside",
-          "cameraMotion": "push_in",
+          "assetKey": "s03_rescue_lantern_dawn",
+          "cameraMotion": "ken_burns",
           "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 276.0,
-          "endSec": 290.0,
-          "assetType": "ai_scene",
-          "assetKey": "s04_arunima_fierce",
-          "cameraMotion": "dramatic_zoom",
-          "transitionIn": "cut"
         }
       ],
       "kineticTexts": [
         {
-          "startSec": 250.0,
-          "endSec": 258.6,
+          "startSec": 214.0,
+          "endSec": 228.5,
+          "primaryText": "रात भर पटरियों पर घायल पड़ी रही… पर हौसला नहीं टूटा।",
+          "secondaryText": "11 APRIL 2011 • INJURED BESIDE THE TRACKS",
+          "style": "subtitle_clean"
+        }
+      ]
+    },
+    {
+      "id": "scene_05_arunima_pictures",
+      "startSec": 246.0,
+      "endSec": 290.0,
+      "mode": "ai_convo",
+      "mood": "training_grit",
+      "shots": [
+        {
+          "startSec": 246.0,
+          "endSec": 259.0,
+          "assetType": "ai_scene",
+          "assetKey": "arunima_real_04",
+          "cameraMotion": "push_in",
+          "transitionIn": "dip_black"
+        },
+        {
+          "startSec": 259.0,
+          "endSec": 270.0,
+          "assetType": "ai_scene",
+          "assetKey": "arunima_real_01",
+          "cameraMotion": "ken_burns",
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 270.0,
+          "endSec": 280.5,
+          "assetType": "ai_scene",
+          "assetKey": "arunima_real_05",
+          "cameraMotion": "push_in",
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 280.5,
+          "endSec": 290.0,
+          "assetType": "ai_scene",
+          "assetKey": "arunima_real_06",
+          "cameraMotion": "pull_out",
+          "transitionIn": "crossfade"
+        }
+      ],
+      "kineticTexts": [
+        {
+          "startSec": 249.5,
+          "endSec": 258.5,
           "primaryText": "7-TIME NATIONAL LEVEL VOLLEYBALL CHAMPION",
           "secondaryText": "यह कहानी है अरुणिमा सिन्हा की",
           "style": "title_slam"
@@ -352,70 +350,43 @@
         },
         {
           "startSec": 276.0,
-          "endSec": 284.0,
+          "endSec": 284.5,
           "primaryText": "अभी तो मेरी पूरी ज़िन्दगी बाकी है! मुझे India को Olympic Medal दिलाना है!",
-          "secondaryText": "ARUNIMA'S DEFIANT ROAR FROM THE HOSPITAL BED",
+          "secondaryText": "ARUNIMA'S DEFIANT ROAR",
           "style": "dialogue_punch",
           "speaker": "Arunima"
         }
       ]
     },
     {
-      "id": "scene_05_poetry",
+      "id": "scene_06_crutches_poetry",
       "startSec": 290.0,
-      "endSec": 384.0,
+      "endSec": 382.0,
       "mode": "kinetic_poetry",
       "mood": "poetry_ember",
       "shots": [
         {
           "startSec": 290.0,
-          "endSec": 297.2,
-          "assetType": "yt_clip",
-          "assetKey": "poetry_dark_01",
-          "cameraMotion": "steady",
-          "clipStartSec": 0,
+          "endSec": 320.0,
+          "assetType": "ai_scene",
+          "assetKey": "s05_crutches_hospital_corridor",
+          "cameraMotion": "push_in",
           "transitionIn": "dip_black"
         },
         {
-          "startSec": 297.2,
-          "endSec": 322.0,
+          "startSec": 320.0,
+          "endSec": 351.0,
           "assetType": "ai_scene",
-          "assetKey": "s05_poetry_shadow_rise",
-          "cameraMotion": "push_in",
+          "assetKey": "s05_crutches_dawn_courtyard",
+          "cameraMotion": "ken_burns",
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 322.0,
-          "endSec": 336.0,
+          "startSec": 351.0,
+          "endSec": 382.0,
           "assetType": "ai_scene",
-          "assetKey": "s05_poetry_shastra_grip",
-          "cameraMotion": "dramatic_zoom",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 336.0,
-          "endSec": 350.0,
-          "assetType": "yt_clip",
-          "assetKey": "poetry_dark_01",
-          "cameraMotion": "steady",
-          "clipStartSec": 8,
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 350.0,
-          "endSec": 371.5,
-          "assetType": "ai_scene",
-          "assetKey": "s05_poetry_courtyard_resolve",
-          "cameraMotion": "drift_up",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 371.5,
-          "endSec": 384.0,
-          "assetType": "yt_clip",
-          "assetKey": "poetry_dark_01",
-          "cameraMotion": "push_in",
-          "clipStartSec": 20,
+          "assetKey": "s05_crutches_storm_stand",
+          "cameraMotion": "pull_out",
           "transitionIn": "crossfade"
         }
       ],
@@ -457,7 +428,7 @@
         },
         {
           "startSec": 371.5,
-          "endSec": 383.5,
+          "endSec": 381.5,
           "primaryText": "तू चल… तेरे वजूद की समय को भी तलाश है!",
           "secondaryText": "History is waiting",
           "style": "poetry_hero"
@@ -465,44 +436,43 @@
       ]
     },
     {
-      "id": "scene_06_maa_talk",
-      "startSec": 384.0,
-      "endSec": 429.5,
-      "mode": "hybrid",
-      "mood": "warm_home",
+      "id": "scene_07_hospital_room",
+      "startSec": 382.0,
+      "endSec": 410.0,
+      "mode": "ai_convo",
+      "mood": "hospital_teal",
       "shots": [
         {
-          "startSec": 384.0,
-          "endSec": 392.5,
+          "startSec": 382.0,
+          "endSec": 390.0,
           "assetType": "ai_scene",
-          "assetKey": "s06_maa_arunima_talk",
-          "cameraMotion": "push_in",
+          "assetKey": "s04_hospital_doctor",
+          "cameraMotion": "pull_out",
           "transitionIn": "dip_black"
         },
         {
-          "startSec": 392.5,
-          "endSec": 403.6,
+          "startSec": 390.0,
+          "endSec": 397.0,
           "assetType": "ai_scene",
-          "assetKey": "s06_prosthetic_resolve_cu",
+          "assetKey": "s04_doctor_gentle_news",
           "cameraMotion": "push_in",
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 403.6,
-          "endSec": 412.5,
+          "startSec": 397.0,
+          "endSec": 403.5,
           "assetType": "ai_scene",
-          "assetKey": "s06_arunima_everest_vow",
-          "cameraMotion": "dramatic_zoom",
-          "transitionIn": "cut"
+          "assetKey": "s04_maa_weeping_bedside",
+          "cameraMotion": "push_in",
+          "transitionIn": "crossfade"
         },
         {
-          "startSec": 412.5,
-          "endSec": 429.5,
-          "assetType": "yt_clip",
-          "assetKey": "everest_reveal_01",
-          "cameraMotion": "push_in",
-          "clipStartSec": 0,
-          "transitionIn": "dip_black"
+          "startSec": 403.5,
+          "endSec": 410.0,
+          "assetType": "ai_scene",
+          "assetKey": "s04_arunima_fierce",
+          "cameraMotion": "dramatic_zoom",
+          "transitionIn": "cut"
         }
       ],
       "kineticTexts": [
@@ -518,7 +488,7 @@
           "startSec": 392.8,
           "endSec": 399.1,
           "primaryText": "नहीं माँ, अभी तो मैंने बस चलना सीखा है… बहुत कुछ हासिल करना है!",
-          "secondaryText": "ARUNIMA: Taking her first steps on a prosthetic leg",
+          "secondaryText": "ARUNIMA: Rising from the hospital bed",
           "style": "subtitle_clean",
           "speaker": "Arunima"
         },
@@ -532,31 +502,33 @@
         },
         {
           "startSec": 404.0,
-          "endSec": 411.8,
+          "endSec": 409.6,
           "primaryText": "मैं इस दुनिया के सबसे ऊँचे पहाड़, Mount Everest पर जाऊँगी!",
           "secondaryText": "THE IMPOSSIBLE VOW",
           "style": "dialogue_punch",
           "speaker": "Arunima"
-        },
-        {
-          "startSec": 413.0,
-          "endSec": 422.0,
-          "primaryText": "MOUNT EVEREST • 8,848 METERS",
-          "secondaryText": "और इस तरह सबसे कठिन सफ़र की शुरुआत हुई",
-          "style": "title_slam"
         }
       ]
     },
     {
-      "id": "scene_07_training",
-      "startSec": 429.5,
-      "endSec": 501.0,
+      "id": "scene_08_everest_training",
+      "startSec": 410.0,
+      "endSec": 490.0,
       "mode": "yt_video",
       "mood": "training_grit",
       "shots": [
         {
+          "startSec": 410.0,
+          "endSec": 429.5,
+          "assetType": "yt_clip",
+          "assetKey": "everest_reveal_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "dip_black"
+        },
+        {
           "startSec": 429.5,
-          "endSec": 453.0,
+          "endSec": 451.0,
           "assetType": "yt_clip",
           "assetKey": "training_run_01",
           "cameraMotion": "push_in",
@@ -564,8 +536,8 @@
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 453.0,
-          "endSec": 477.0,
+          "startSec": 451.0,
+          "endSec": 472.0,
           "assetType": "yt_clip",
           "assetKey": "training_climb_01",
           "cameraMotion": "steady",
@@ -573,16 +545,23 @@
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 477.0,
-          "endSec": 501.0,
+          "startSec": 472.0,
+          "endSec": 490.0,
           "assetType": "yt_clip",
           "assetKey": "training_run_01",
           "cameraMotion": "steady",
-          "clipStartSec": 1,
+          "clipStartSec": 2,
           "transitionIn": "crossfade"
         }
       ],
       "kineticTexts": [
+        {
+          "startSec": 413.0,
+          "endSec": 422.0,
+          "primaryText": "MOUNT EVEREST • 8,848 METERS",
+          "secondaryText": "और इस तरह सबसे कठिन सफ़र की शुरुआत हुई",
+          "style": "title_slam"
+        },
         {
           "startSec": 429.8,
           "endSec": 445.5,
@@ -599,7 +578,7 @@
         },
         {
           "startSec": 478.0,
-          "endSec": 494.0,
+          "endSec": 489.5,
           "primaryText": "मैं जीना, मैं जीना, मैं पूरी तरह!",
           "secondaryText": "Turning every scar into strength",
           "style": "subtitle_clean"
@@ -607,38 +586,45 @@
       ]
     },
     {
-      "id": "scene_08_comeback",
-      "startSec": 501.0,
-      "endSec": 528.2,
+      "id": "scene_09_dont_give_up",
+      "startSec": 490.0,
+      "endSec": 540.0,
       "mode": "ai_convo",
       "mood": "poetry_ember",
       "shots": [
         {
-          "startSec": 501.0,
-          "endSec": 512.2,
+          "startSec": 490.0,
+          "endSec": 508.0,
+          "assetType": "ai_scene",
+          "assetKey": "s08_dont_give_up_still",
+          "cameraMotion": "push_in",
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 508.0,
+          "endSec": 524.0,
           "assetType": "ai_scene",
           "assetKey": "s08_arunima_heroic_stand",
           "cameraMotion": "dramatic_zoom",
-          "transitionIn": "cut"
+          "transitionIn": "crossfade"
         },
         {
-          "startSec": 512.2,
-          "endSec": 519.8,
+          "startSec": 524.0,
+          "endSec": 540.0,
           "assetType": "ai_scene",
-          "assetKey": "s08_society_whisper_bokeh",
-          "cameraMotion": "pan_left",
-          "transitionIn": "cut"
-        },
-        {
-          "startSec": 519.8,
-          "endSec": 528.2,
-          "assetType": "ai_scene",
-          "assetKey": "s08_society_taunt",
+          "assetKey": "s08_dont_give_up_summit_gaze",
           "cameraMotion": "push_in",
           "transitionIn": "crossfade"
         }
       ],
       "kineticTexts": [
+        {
+          "startSec": 490.5,
+          "endSec": 500.5,
+          "primaryText": "DON'T GIVE UP",
+          "secondaryText": "UNBREAKABLE WILL • UNSTOPPABLE SPIRIT",
+          "style": "title_slam"
+        },
         {
           "startSec": 501.4,
           "endSec": 511.8,
@@ -654,19 +640,26 @@
           "secondaryText": "SOCIETY'S MOCKERY • SILENCED BY COURAGE",
           "style": "subtitle_clean",
           "speaker": "Taunters"
+        },
+        {
+          "startSec": 528.2,
+          "endSec": 539.5,
+          "primaryText": "DON'T GIVE UP — माना कि मुश्किल है सफ़र!",
+          "secondaryText": "EVERY STEP TOWARD THE SUMMIT",
+          "style": "poetry_hero"
         }
       ]
     },
     {
-      "id": "scene_09_everest_ascent",
-      "startSec": 528.2,
-      "endSec": 588.8,
+      "id": "scene_10_everest_climb",
+      "startSec": 540.0,
+      "endSec": 597.0,
       "mode": "yt_video",
       "mood": "everest_icy",
       "shots": [
         {
-          "startSec": 528.2,
-          "endSec": 541.5,
+          "startSec": 540.0,
+          "endSec": 559.0,
           "assetType": "yt_clip",
           "assetKey": "everest_blizzard_01",
           "cameraMotion": "steady",
@@ -674,8 +667,8 @@
           "transitionIn": "dip_black"
         },
         {
-          "startSec": 541.5,
-          "endSec": 558.8,
+          "startSec": 559.0,
+          "endSec": 578.0,
           "assetType": "yt_clip",
           "assetKey": "everest_ridge_01",
           "cameraMotion": "push_in",
@@ -683,37 +676,21 @@
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 558.8,
-          "endSec": 574.0,
+          "startSec": 578.0,
+          "endSec": 597.0,
           "assetType": "yt_clip",
-          "assetKey": "everest_blizzard_01",
-          "cameraMotion": "steady",
-          "clipStartSec": 10,
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 574.0,
-          "endSec": 588.8,
-          "assetType": "yt_clip",
-          "assetKey": "everest_ridge_01",
+          "assetKey": "everest_summit_01",
           "cameraMotion": "push_in",
-          "clipStartSec": 12,
+          "clipStartSec": 0,
           "transitionIn": "crossfade"
         }
       ],
       "kineticTexts": [
         {
-          "startSec": 528.5,
-          "endSec": 541.0,
-          "primaryText": "माना कि मुश्किल है सफ़र, पर सुन ओ मुसाफ़िर…",
-          "secondaryText": "INTO THE DEATH ZONE • ABOVE 8,000 METERS",
-          "style": "subtitle_clean"
-        },
-        {
           "startSec": 541.8,
           "endSec": 558.6,
           "primaryText": "कदम कदम मिलाये जा, गगन गगन झुकाये जा — अब उठ ज़रा, तू जा!",
-          "secondaryText": "Every step with a bleeding prosthetic",
+          "secondaryText": "INTO THE DEATH ZONE • ABOVE 8,000 METERS",
           "style": "dialogue_punch"
         },
         {
@@ -722,51 +699,26 @@
           "primaryText": "डरना तू बंदेया, रुकना तू बंदेया, राह पे चल बंदेया!",
           "secondaryText": "21 MAY 2013 • FINAL SUMMIT PUSH",
           "style": "title_slam"
+        },
+        {
+          "startSec": 588.9,
+          "endSec": 596.5,
+          "primaryText": "देख माँ, आखिर तेरी बेटी इस ऊँचाई पर पहुँच ही गई!",
+          "secondaryText": "FIRST FEMALE AMPUTEE TO CONQUER MOUNT EVEREST",
+          "style": "dialogue_punch",
+          "speaker": "Arunima"
         }
       ]
     },
     {
-      "id": "scene_10_summit",
-      "startSec": 588.8,
+      "id": "scene_11_indian_flag",
+      "startSec": 597.0,
       "endSec": 602.79,
-      "mode": "hybrid",
+      "mode": "yt_video",
       "mood": "summit_sunrise",
       "shots": [
         {
-          "startSec": 588.8,
-          "endSec": 591.3,
-          "assetType": "yt_clip",
-          "assetKey": "everest_summit_01",
-          "cameraMotion": "push_in",
-          "clipStartSec": 0,
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 591.3,
-          "endSec": 594.0,
-          "assetType": "ai_scene",
-          "assetKey": "s10_arunima_summit_smile",
-          "cameraMotion": "pull_out",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 594.0,
-          "endSec": 596.5,
-          "assetType": "ai_scene",
-          "assetKey": "s10_maa_proud_tears",
-          "cameraMotion": "push_in",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 596.5,
-          "endSec": 599.2,
-          "assetType": "ai_scene",
-          "assetKey": "s10_summit_callback",
-          "cameraMotion": "steady",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 599.2,
+          "startSec": 597.0,
           "endSec": 602.79,
           "assetType": "yt_clip",
           "assetKey": "indian_flag_01",
@@ -777,16 +729,8 @@
       ],
       "kineticTexts": [
         {
-          "startSec": 588.9,
-          "endSec": 594.0,
-          "primaryText": "देख माँ, आखिर तेरी बेटी इस ऊँचाई पर पहुँच ही गई!",
-          "secondaryText": "FIRST FEMALE AMPUTEE TO CONQUER MOUNT EVEREST",
-          "style": "dialogue_punch",
-          "speaker": "Arunima"
-        },
-        {
-          "startSec": 594.2,
-          "endSec": 601.5,
+          "startSec": 597.2,
+          "endSec": 602.4,
           "primaryText": "और मिल गई मुझे वो ज़िन्दगी, जिसके मैंने कभी सपने देखे थे।",
           "secondaryText": "PADMA SHRI ARUNIMA SINHA • JAI HIND",
           "style": "poetry_hero",

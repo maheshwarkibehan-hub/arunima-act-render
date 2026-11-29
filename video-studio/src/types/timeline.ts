@@ -1,6 +1,6 @@
 export type SceneMode = 'ai_convo' | 'yt_video' | 'kinetic_poetry' | 'hybrid';
 
-export type AssetType = 'ai_scene' | 'yt_clip';
+export type AssetType = 'ai_scene' | 'yt_clip' | 'geometric_pattern';
 
 export type CameraMotion =
   | 'push_in'

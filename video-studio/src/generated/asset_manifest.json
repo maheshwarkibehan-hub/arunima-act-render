@@ -1,4 +1,40 @@
 {
+  "arunima_real_01": {
+    "path": "assets/scenes/arunima_real_01.png"
+  },
+  "arunima_real_01.png": {
+    "path": "assets/scenes/arunima_real_01.png"
+  },
+  "assets/scenes/arunima_real_01.png": {
+    "path": "assets/scenes/arunima_real_01.png"
+  },
+  "arunima_real_04": {
+    "path": "assets/scenes/arunima_real_04.png"
+  },
+  "arunima_real_04.png": {
+    "path": "assets/scenes/arunima_real_04.png"
+  },
+  "assets/scenes/arunima_real_04.png": {
+    "path": "assets/scenes/arunima_real_04.png"
+  },
+  "arunima_real_05": {
+    "path": "assets/scenes/arunima_real_05.png"
+  },
+  "arunima_real_05.png": {
+    "path": "assets/scenes/arunima_real_05.png"
+  },
+  "assets/scenes/arunima_real_05.png": {
+    "path": "assets/scenes/arunima_real_05.png"
+  },
+  "arunima_real_06": {
+    "path": "assets/scenes/arunima_real_06.png"
+  },
+  "arunima_real_06.png": {
+    "path": "assets/scenes/arunima_real_06.png"
+  },
+  "assets/scenes/arunima_real_06.png": {
+    "path": "assets/scenes/arunima_real_06.png"
+  },
   "s01_arunima_hope": {
     "path": "assets/scenes/s01_arunima_hope.png"
   },
@@ -53,6 +89,15 @@
   "assets/scenes/s01_maa_tiffin_cu.png": {
     "path": "assets/scenes/s01_maa_tiffin_cu.png"
   },
+  "s03_accident_tracks_aftermath": {
+    "path": "assets/scenes/s03_accident_tracks_aftermath.png"
+  },
+  "s03_accident_tracks_aftermath.png": {
+    "path": "assets/scenes/s03_accident_tracks_aftermath.png"
+  },
+  "assets/scenes/s03_accident_tracks_aftermath.png": {
+    "path": "assets/scenes/s03_accident_tracks_aftermath.png"
+  },
   "s03_arunima_chain_defiance": {
     "path": "assets/scenes/s03_arunima_chain_defiance.png"
   },
@@ -61,6 +106,24 @@
   },
   "assets/scenes/s03_arunima_chain_defiance.png": {
     "path": "assets/scenes/s03_arunima_chain_defiance.png"
+  },
+  "s03_injured_arunima_tracks": {
+    "path": "assets/scenes/s03_injured_arunima_tracks.png"
+  },
+  "s03_injured_arunima_tracks.png": {
+    "path": "assets/scenes/s03_injured_arunima_tracks.png"
+  },
+  "assets/scenes/s03_injured_arunima_tracks.png": {
+    "path": "assets/scenes/s03_injured_arunima_tracks.png"
+  },
+  "s03_rescue_lantern_dawn": {
+    "path": "assets/scenes/s03_rescue_lantern_dawn.png"
+  },
+  "s03_rescue_lantern_dawn.png": {
+    "path": "assets/scenes/s03_rescue_lantern_dawn.png"
+  },
+  "assets/scenes/s03_rescue_lantern_dawn.png": {
+    "path": "assets/scenes/s03_rescue_lantern_dawn.png"
   },
   "s03_robbers_aisle_shadows": {
     "path": "assets/scenes/s03_robbers_aisle_shadows.png"
@@ -134,6 +197,33 @@
   "assets/scenes/s04_maa_weeping_bedside.png": {
     "path": "assets/scenes/s04_maa_weeping_bedside.png"
   },
+  "s05_crutches_dawn_courtyard": {
+    "path": "assets/scenes/s05_crutches_dawn_courtyard.png"
+  },
+  "s05_crutches_dawn_courtyard.png": {
+    "path": "assets/scenes/s05_crutches_dawn_courtyard.png"
+  },
+  "assets/scenes/s05_crutches_dawn_courtyard.png": {
+    "path": "assets/scenes/s05_crutches_dawn_courtyard.png"
+  },
+  "s05_crutches_hospital_corridor": {
+    "path": "assets/scenes/s05_crutches_hospital_corridor.png"
+  },
+  "s05_crutches_hospital_corridor.png": {
+    "path": "assets/scenes/s05_crutches_hospital_corridor.png"
+  },
+  "assets/scenes/s05_crutches_hospital_corridor.png": {
+    "path": "assets/scenes/s05_crutches_hospital_corridor.png"
+  },
+  "s05_crutches_storm_stand": {
+    "path": "assets/scenes/s05_crutches_storm_stand.png"
+  },
+  "s05_crutches_storm_stand.png": {
+    "path": "assets/scenes/s05_crutches_storm_stand.png"
+  },
+  "assets/scenes/s05_crutches_storm_stand.png": {
+    "path": "assets/scenes/s05_crutches_storm_stand.png"
+  },
   "s05_poetry_courtyard_resolve": {
     "path": "assets/scenes/s05_poetry_courtyard_resolve.png"
   },
@@ -196,6 +286,24 @@
   },
   "assets/scenes/s08_arunima_heroic_stand.png": {
     "path": "assets/scenes/s08_arunima_heroic_stand.png"
+  },
+  "s08_dont_give_up_still": {
+    "path": "assets/scenes/s08_dont_give_up_still.png"
+  },
+  "s08_dont_give_up_still.png": {
+    "path": "assets/scenes/s08_dont_give_up_still.png"
+  },
+  "assets/scenes/s08_dont_give_up_still.png": {
+    "path": "assets/scenes/s08_dont_give_up_still.png"
+  },
+  "s08_dont_give_up_summit_gaze": {
+    "path": "assets/scenes/s08_dont_give_up_summit_gaze.png"
+  },
+  "s08_dont_give_up_summit_gaze.png": {
+    "path": "assets/scenes/s08_dont_give_up_summit_gaze.png"
+  },
+  "assets/scenes/s08_dont_give_up_summit_gaze.png": {
+    "path": "assets/scenes/s08_dont_give_up_summit_gaze.png"
   },
   "s08_society_taunt": {
     "path": "assets/scenes/s08_society_taunt.png"
