@@ -1,0 +1,433 @@
+{
+  "version": "2.0",
+  "project": "Class 6 Annual Function - Arunima Sinha Act",
+  "aspectRatio": "16:9",
+  "targetResolution": "1920x1080",
+  "globalStyle": {
+    "aesthetic": "Grounded 35mm live-action Indian biographical cinema film still (comparable to Dangal, Bhaag Milkha Bhaag, 12th Fail). Natural skin texture with realistic pores and subtle imperfections, authentic middle-class Indian sets and costumes, ARRI Alexa 35mm anamorphic warmth, natural organic film grain, shallow depth of field, motivated natural lighting.",
+    "contentSafety": "Class 6 school stage LED appropriate: zero gore, zero graphic blood, zero explicit weapons.",
+    "negativePrompt": "plastic CGI, glossy AI skin, airbrushed face, 3D render, anime, cartoon, oversaturated HDR, text overlay, subtitles, watermark, logo, distorted hands, extra limbs, blood, gore"
+  },
+  "phase1_characterReferences": [
+    {
+      "id": "arunima_ref",
+      "filename": "arunima_ref.png",
+      "outputPath": "assets/characters/arunima_ref.png",
+      "aspectRatio": "16:9",
+      "characterName": "Arunima Sinha",
+      "role": "Protagonist (young Indian athletic woman, age 19-21)",
+      "referenceImages": [],
+      "prompt": "35mm live-action biographical film character reference sheet, 16:9 neutral warm-grey studio backdrop, soft natural window key light. Indian athletic young woman aged 19-21 (Arunima), oval-to-heart-shaped face, warm medium-wheatish natural Indian skin texture with realistic pores and zero retouching, expressive dark brown eyes full of determination, dark black hair neatly tied back in a practical low ponytail with a few natural loose strands, lean athletic build. Wearing a simple clean navy-and-white athletic tracksuit jacket over a modest cotton t-shirt. Two side-by-side clean framing angles on the same sheet: medium waist-up front portrait and slight 3/4 facial close-up for strict facial identity locking. ARRI Alexa 35mm anamorphic lens, subtle film grain, authentic Indian cinema realism, no text or labels."
+    },
+    {
+      "id": "maa_ref",
+      "filename": "maa_ref.png",
+      "outputPath": "assets/characters/maa_ref.png",
+      "aspectRatio": "16:9",
+      "characterName": "Maa (Arunima's Mother)",
+      "role": "Warm middle-aged Indian mother (age 45-50)",
+      "referenceImages": [],
+      "prompt": "35mm live-action biographical film character reference sheet, 16:9 neutral warm-cream studio backdrop, soft golden window light. Graceful middle-aged Indian woman aged 45-50 (Maa), warm maternal face with subtle natural laugh lines and realistic skin texture, caring expressive dark eyes, small simple maroon bindi on forehead, dark hair with subtle natural silver strands at the temples tied back in a neat low bun. Wearing a modest soft earthy-cotton handloom saree with a simple blouse and thin plain bangles. Two side-by-side clean framing angles on the same sheet: medium waist-up front portrait and gentle 3/4 facial close-up for strict facial identity locking. ARRI Alexa 35mm anamorphic lens, subtle film grain, authentic Indian cinema realism, no text or labels."
+    },
+    {
+      "id": "doctor_ref",
+      "filename": "doctor_ref.png",
+      "outputPath": "assets/characters/doctor_ref.png",
+      "aspectRatio": "16:9",
+      "characterName": "Doctor",
+      "role": "Empathetic Indian male doctor (age 40-45)",
+      "referenceImages": [],
+      "prompt": "35mm live-action biographical film character reference sheet, 16:9 neutral cool-grey hospital backdrop, soft diffused natural light. Indian male doctor aged 40-45, mature compassionate face, neatly trimmed salt-and-pepper hair and neat short mustache, tired yet empathetic serious dark eyes, natural skin texture. Wearing a crisp white doctor lab coat over a light-blue collared button-down shirt with a black stethoscope draped around his neck. Two side-by-side clean framing angles on the same sheet: medium waist-up front portrait and slight 3/4 facial close-up for strict facial identity locking. ARRI Alexa 35mm anamorphic lens, subtle film grain, authentic Indian cinema realism, no text or labels."
+    }
+  ],
+  "phase2_sceneStills": [
+    {
+      "id": "s01_home_packing",
+      "sceneRef": "scene_01_home",
+      "beat": "Maa & Arunima tiffin packing two-shot",
+      "filename": "s01_home_packing.png",
+      "outputPath": "assets/scenes/s01_home_packing.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/maa_ref.png",
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Warm morning golden-amber sunlight, nostalgic middle-class Indian home warmth",
+      "prompt": "35mm live-action Indian biographical cinema still, 16:9, ARRI Alexa anamorphic 35mm lens, shallow depth of field. Exact same faces and wardrobes as maa_ref.png and arunima_ref.png. Inside a modest, warm sunlit middle-class Indian home dining/kitchen corner with warm cream walls, grilled window letting in golden morning sunbeams, and a patterned table cloth. Maa (from maa_ref.png) in her cotton saree stands warmly packing freshly made golden aloo pooris into a stainless steel tiffin lunchbox wrapped in a clean cloth. Beside her, Arunima (from arunima_ref.png) in her simple athletic tracksuit with a worn canvas sports duffle bag slung over one shoulder watches with an affectionate, bright smile. Natural skin texture, authentic household details (steel glasses, brass/steel utensils), subtle 35mm film grain, zero CGI gloss."
+    },
+    {
+      "id": "s01_maa_tiffin_cu",
+      "sceneRef": "scene_01_home",
+      "beat": "Maa packing aloo poori close-up",
+      "filename": "s01_maa_tiffin_cu.png",
+      "outputPath": "assets/scenes/s01_maa_tiffin_cu.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/maa_ref.png"
+      ],
+      "lightingAndPalette": "Warm morning golden window light catching steam and steel tiffin",
+      "prompt": "35mm live-action Indian biographical cinema close-up still, 16:9, ARRI Alexa anamorphic 50mm lens, shallow depth of field. Exact same face, hair bun, bindi, and cotton saree as maa_ref.png. Intimate warm medium close-up of Maa in her modest Indian kitchen gently folding hot golden aloo pooris in clean cotton cloth/foil and placing them lovingly into a shiny stainless steel tiffin box on the wooden table. Warm morning sunlight catches subtle steam and her thin bangles, her loving maternal smile and tender eyes focused on the lunchbox. Natural skin texture, grounded realism, subtle 35mm film grain."
+    },
+    {
+      "id": "s01_arunima_playful",
+      "sceneRef": "scene_01_home",
+      "beat": "Arunima smiling playfully ('national volleyball player')",
+      "filename": "s01_arunima_playful.png",
+      "outputPath": "assets/scenes/s01_arunima_playful.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Warm sunlit home interior, lively golden rim light",
+      "prompt": "35mm live-action Indian biographical cinema medium close-up still, 16:9, ARRI Alexa anamorphic 50mm lens, shallow depth of field. Exact same face, ponytail, and navy-and-white athletic tracksuit as arunima_ref.png. Arunima standing in the sunlit Indian home dining room with her canvas sports bag strap over one shoulder, grinning playfully with proud, lively youthful confidence and sparkling dark eyes as she teases her mother ('national volleyball player!'). Warm sunlit home background softly blurred, natural skin texture, candid charm, subtle 35mm film grain."
+    },
+    {
+      "id": "s01_maa_doorway_advice",
+      "sceneRef": "scene_01_home",
+      "beat": "Maa emotional doorway advice",
+      "filename": "s01_maa_doorway_advice.png",
+      "outputPath": "assets/scenes/s01_maa_doorway_advice.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/maa_ref.png",
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Golden morning backlight at wooden doorway, emotional warm amber glow",
+      "prompt": "35mm live-action Indian biographical cinema over-the-shoulder still, 16:9, ARRI Alexa anamorphic 50mm lens, shallow depth of field. Exact same faces and wardrobes as maa_ref.png and arunima_ref.png. Over-the-shoulder angle past Arunima's blurred foreground shoulder onto Maa standing at the carved wooden front doorway in warm morning sunbeams. Maa gently cups Arunima's cheek with one hand, her eyes glistening with tender concern, pride, and heartfelt maternal advice before the journey. Natural skin texture, authentic Indian doorway details, subtle 35mm film grain."
+    },
+    {
+      "id": "s01_home_hug",
+      "sceneRef": "scene_01_home",
+      "beat": "Warm doorway hug ('pyaari si jhappi')",
+      "filename": "s01_home_hug.png",
+      "outputPath": "assets/scenes/s01_home_hug.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/maa_ref.png",
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Golden morning backlight at doorway, emotional warm amber glow",
+      "prompt": "35mm live-action Indian biographical cinema still, 16:9, ARRI Alexa anamorphic 50mm lens, shallow depth of field. Exact same faces and wardrobes as maa_ref.png and arunima_ref.png. Near the carved wooden front doorway of the modest Indian home, warm golden morning sunlight streaming behind them illuminating soft dust motes in the air. Maa (from maa_ref.png) and Arunima (from arunima_ref.png, sports bag strap over her shoulder) share an emotional, tender warm hug. Maa's eyes glisten with loving maternal pride as she holds Arunima close; Arunima smiles softly with deep warmth and gratitude. Natural skin texture, candid emotional cinema framing, subtle 35mm film grain."
+    },
+    {
+      "id": "s01_arunima_hope",
+      "sceneRef": "scene_01_home",
+      "beat": "Arunima quiet prayer & dream ('stage par rote-rote / job + khel')",
+      "filename": "s01_arunima_hope.png",
+      "outputPath": "assets/scenes/s01_arunima_hope.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Soft directional morning window light, serene hopeful amber and soft shadow",
+      "prompt": "35mm live-action Indian biographical cinema still, 16:9, ARRI Alexa anamorphic 50mm lens, shallow depth of field. Exact same face, hair, and athletic tracksuit as arunima_ref.png. Arunima sitting thoughtfully on a simple wooden bed beside a grilled bedroom window in morning sunlight. Soft golden daylight models one side of her face as she looks slightly upward out the window in quiet, hopeful prayer and resolve, dreaming of her future ('job and sports'). In soft background focus on a modest wooden shelf: a volleyball and a small ribboned sports medal. Natural skin texture, grounded realism, subtle 35mm film grain."
+    },
+    {
+      "id": "s03_train_window_night",
+      "sceneRef": "scene_03_robbery",
+      "beat": "Arunima seated by night sleeper train window",
+      "filename": "s03_train_window_night.png",
+      "outputPath": "assets/scenes/s03_train_window_night.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Moody cool midnight blue window spill balanced with dim amber overhead sleeper bulb",
+      "prompt": "35mm live-action Indian biographical cinema still, 16:9, ARRI Alexa anamorphic 40mm lens, shallow depth of field. Exact same face, ponytail, and casual tracksuit/kurta as arunima_ref.png. Inside a dim Indian Railways blue-berth sleeper coach at night, Arunima sits thoughtfully beside the barred train window clutching her canvas sports bag on her lap, watching dark countryside shadows streak past under pale moonlight. Dim warm amber tungsten light softly illuminates one cheek against deep blue night shadows. Quiet foreboding stillness, natural skin texture, authentic weathered train compartment details, 35mm film grain."
+    },
+    {
+      "id": "s03_robbers_aisle_shadows",
+      "sceneRef": "scene_03_robbery",
+      "beat": "Robbers entering dark sleeper aisle in shadows",
+      "filename": "s03_robbers_aisle_shadows.png",
+      "outputPath": "assets/scenes/s03_robbers_aisle_shadows.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Dark moody midnight blue shadows with harsh flickering amber tungsten backlight",
+      "prompt": "35mm live-action Indian biographical thriller cinema still, 16:9, ARRI Alexa anamorphic 35mm lens, tense shallow depth. Over-the-shoulder perspective past Arunima's blurred foreground shoulder (matching ponytail and tracksuit collar of arunima_ref.png) looking down the narrow dark aisle of an Indian Railways sleeper train at night. Two menacing dark silhouetted figures of robbers step menacingly down the cramped corridor toward her under a flickering overhead amber bulb and deep blue night shadows. Class 6 safe dramatic suspense: zero gore, zero blood, no explicit weapons shown. Authentic gritty train atmosphere, 35mm film grain."
+    },
+    {
+      "id": "s03_arunima_chain_defiance",
+      "sceneRef": "scene_03_robbery",
+      "beat": "Arunima gripping chain & bag in fierce defiance",
+      "filename": "s03_arunima_chain_defiance.png",
+      "outputPath": "assets/scenes/s03_arunima_chain_defiance.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "High-contrast warm amber tungsten edge light against deep cold night shadows",
+      "prompt": "35mm live-action Indian biographical thriller close-up still, 16:9, ARRI Alexa anamorphic 65mm lens, shallow depth of field. Exact same face and ponytail as arunima_ref.png. Tight dramatic medium close-up of Arunima inside the dark sleeper train compartment, one hand gripping her sports bag strap and the other instinctively protecting the thin chain at her neck, eyes wide with fearless courage and unyielding defiance. Harsh warm tungsten bulb glints in her eyes against deep indigo night shadows. Class 6 safe, zero blood or gore, raw natural skin texture, 35mm film grain."
+    },
+    {
+      "id": "s03_train_robbers",
+      "sceneRef": "scene_03_robbery",
+      "beat": "Dramatic train confrontation wide shot",
+      "filename": "s03_train_robbers.png",
+      "outputPath": "assets/scenes/s03_train_robbers.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "High-contrast dark night blue shadows mixed with flickering amber tungsten train bulb",
+      "prompt": "35mm live-action Indian biographical thriller cinema still, 16:9, ARRI Alexa anamorphic 35mm lens, tense handheld depth. Exact same face and ponytail as arunima_ref.png. Inside a dark Indian Railways blue-berth sleeper train compartment at night, illuminated only by dim warm amber overhead tungsten light and cool blue moonlight through the barred train window. Arunima stands bravely backed against a train berth, fiercely clutching her sports bag with one hand and protecting a thin chain at her neck with the other, her eyes locked in fearless defiance. In the foreground/midground, two menacing out-of-focus dark silhouetted figures of train robbers confront her in the narrow aisle. Class 6 school-appropriate dramatic tension: zero blood, zero gore, no explicit weapons visible. Authentic weathered Indian sleeper coach interior, heavy mood, 35mm film grain."
+    },
+    {
+      "id": "s03_train_fall_silhouette",
+      "sceneRef": "scene_03_robbery",
+      "beat": "Open vestibule night doorway rushing into darkness",
+      "filename": "s03_train_fall_silhouette.png",
+      "outputPath": "assets/scenes/s03_train_fall_silhouette.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Stormy dark midnight blue-teal moonlight, cold rain mist, faint amber vestibule spill",
+      "prompt": "35mm live-action Indian biographical drama cinema still, 16:9, ARRI Alexa anamorphic 28mm wide lens, dramatic silhouette and speed motion blur. View from inside a dark Indian train vestibule looking out through the open metal train doorway into a rushing stormy night. Outside the open door, trees and night darkness streak past in intense horizontal motion blur under cold blue-teal moonlight and mist. At the threshold of the open doorway, the tense backlit dark silhouette of Arunima (matching the slender build and ponytail silhouette of arunima_ref.png) braces against the rushing wind in a frozen moment of high-stakes peril. Class 6 safe: pure silhouette and atmospheric cinema tension, zero gore, zero graphic impact, organic 35mm grain."
+    },
+    {
+      "id": "s04_hospital_doctor",
+      "sceneRef": "scene_04_hospital",
+      "beat": "Hospital ward wide: Doctor, Maa & Arunima",
+      "filename": "s04_hospital_doctor.png",
+      "outputPath": "assets/scenes/s04_hospital_doctor.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/doctor_ref.png",
+        "assets/characters/maa_ref.png",
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Cool muted clinical teal-blue hospital light balanced with soft diffused window light",
+      "prompt": "35mm live-action Indian biographical cinema still, 16:9, ARRI Alexa anamorphic 40mm lens, natural depth of field. Exact same faces and wardrobes as doctor_ref.png, maa_ref.png, and arunima_ref.png. Inside a realistic modest Indian hospital ward room with pale seafoam-green painted walls, metal hospital bed, and IV drip stand. Doctor (from doctor_ref.png, white coat and stethoscope) stands gently and gravely speaking to a deeply worried, tearful Maa (from maa_ref.png in her cotton saree) who holds her hands together near the bedside. Propped up against white pillows on the hospital bed in a simple cotton hospital gown (clean white sheet neatly covering her lower body, zero graphic wounds or blood), Arunima (from arunima_ref.png) looks shocked yet already showing quiet inner resolve. Realistic clinical atmosphere, natural skin texture, 35mm film grain."
+    },
+    {
+      "id": "s04_doctor_gentle_news",
+      "sceneRef": "scene_04_hospital",
+      "beat": "Doctor gently breaking the news ('wheelchair')",
+      "filename": "s04_doctor_gentle_news.png",
+      "outputPath": "assets/scenes/s04_doctor_gentle_news.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/doctor_ref.png",
+        "assets/characters/maa_ref.png"
+      ],
+      "lightingAndPalette": "Cool muted clinical teal-blue hospital fluorescent and soft overcast window light",
+      "prompt": "35mm live-action Indian biographical cinema medium close-up still, 16:9, ARRI Alexa anamorphic 50mm lens, shallow depth of field. Exact same face, white lab coat, and stethoscope as doctor_ref.png. Over-the-shoulder view past Maa's blurred cotton-saree shoulder (from maa_ref.png) onto the Doctor speaking gently with solemn empathy and a heavy heart in the hospital ward, holding a medical clipboard against his side. Soft overcast hospital light, realistic skin texture, compassionate gravity, 35mm film grain."
+    },
+    {
+      "id": "s04_maa_weeping_bedside",
+      "sceneRef": "scene_04_hospital",
+      "beat": "Maa weeping quietly near hospital bedside",
+      "filename": "s04_maa_weeping_bedside.png",
+      "outputPath": "assets/scenes/s04_maa_weeping_bedside.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/maa_ref.png"
+      ],
+      "lightingAndPalette": "Muted cool teal-blue hospital ward light with gentle warm skin tone preservation",
+      "prompt": "35mm live-action Indian biographical cinema medium close-up still, 16:9, ARRI Alexa anamorphic 65mm lens, shallow depth of field. Exact same face, hair bun, bindi, and cotton saree as maa_ref.png. Emotional close-up of Maa standing beside the hospital bed railing, pressing the edge of her saree pallu lightly near her trembling lips as quiet tears roll down her cheeks in heartbreak and maternal anguish. Out-of-focus seafoam hospital wall and IV stand behind her, raw authentic emotion, natural skin texture, 35mm film grain."
+    },
+    {
+      "id": "s04_arunima_fierce",
+      "sceneRef": "scene_04_hospital",
+      "beat": "Arunima tear+fire close-up ('Abhi poori zindagi baaki hai / Olympic medal')",
+      "filename": "s04_arunima_fierce.png",
+      "outputPath": "assets/scenes/s04_arunima_fierce.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Moody cool teal hospital background with warm determined rim light on Arunima's face",
+      "prompt": "35mm live-action Indian biographical cinema close-up still, 16:9, ARRI Alexa anamorphic 85mm portrait lens, razor-thin shallow depth of field. Exact same face as arunima_ref.png. Tight emotional close-up of Arunima seated upright in the hospital bed/wheelchair, soft out-of-focus cool teal hospital room behind her. Fresh natural tear tracks glisten on her cheeks, yet her jaw is set firmly and her dark eyes blaze with fierce unbreakable fire and defiance ('Abhi toh meri poori zindagi baaki hai!'). Subtle warm light catches her eyes and cheek against the cool clinical backdrop. Raw natural skin texture, zero airbrushing, powerful 35mm cinema close-up."
+    },
+    {
+      "id": "s05_poetry_shadow_rise",
+      "sceneRef": "scene_05_poetry",
+      "beat": "Poetry beat 1: Emerging from shadow ('Tu khud ki khoj mein nikal')",
+      "filename": "s05_poetry_shadow_rise.png",
+      "outputPath": "assets/scenes/s05_poetry_shadow_rise.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "High-contrast chiaroscuro dark slate shadows with single warm amber key shaft",
+      "prompt": "35mm live-action Indian biographical cinema dramatic portrait, 16:9, ARRI Alexa anamorphic 65mm lens, deep chiaroscuro lighting. Exact same face, ponytail, and athletic intensity as arunima_ref.png. In a dark minimalist training hall / courtyard at dusk, a single sharp beam of warm amber light cuts across dark slate shadows illuminating half of Arunima's determined face as she raises her chin slowly with calm, awakening resolve ('Tu khud ki khoj mein nikal'). Subtle floating dust motes in the light beam, natural skin texture, zero CGI gloss, 35mm film grain."
+    },
+    {
+      "id": "s05_poetry_shastra_grip",
+      "sceneRef": "scene_05_poetry",
+      "beat": "Poetry beat 2: Gripping iron / climbing rope ('bana le inko shastra tu')",
+      "filename": "s05_poetry_shastra_grip.png",
+      "outputPath": "assets/scenes/s05_poetry_shastra_grip.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Gritty dark charcoal background with warm amber rim light and subtle glowing dust/ember motes",
+      "prompt": "35mm live-action Indian biographical cinema close-up still, 16:9, ARRI Alexa anamorphic 50mm lens, shallow depth of field. Featuring Arunima (matching face, athletic build, and tracksuit/t-shirt of arunima_ref.png) in a dark gritty training gym/courtyard. Tight dramatic framing on her chalk-dusted, determined hands gripping a thick coarse climbing rope / iron bar tightly, muscles taut, with her determined eyes and lower face in focused soft-amber rim light behind her hands ('Jo tujhse lipti bediyaan... bana le inko shastra tu'). Gritty atmospheric realism, subtle floating backlit dust motes, 35mm film grain."
+    },
+    {
+      "id": "s05_poetry_courtyard_resolve",
+      "sceneRef": "scene_05_poetry",
+      "beat": "Poetry beat 3: Standing tall against storm ('charitra jab pavitra hai')",
+      "filename": "s05_poetry_courtyard_resolve.png",
+      "outputPath": "assets/scenes/s05_poetry_courtyard_resolve.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Dramatic twilight storm clouds with fierce golden horizon backlight",
+      "prompt": "35mm live-action Indian biographical cinema heroic low-angle still, 16:9, ARRI Alexa anamorphic 35mm lens. Exact same face, ponytail, and athletic silhouette as arunima_ref.png. Low-angle medium-wide shot of Arunima standing solitary and unshakeable on an open terrace/ground against brooding dark storm clouds split by a golden-amber horizon break. Wind catches stray hair strands around her calm, fearless profile as she gazes ahead toward the distant horizon ('Charitra jab pavitra hai...'). Epic biographical cinema framing, 35mm film grain."
+    },
+    {
+      "id": "s06_maa_arunima_talk",
+      "sceneRef": "scene_06_maa_talk",
+      "beat": "Maa & Arunima home sofa talk (prosthetic leg visible)",
+      "filename": "s06_maa_arunima_talk.png",
+      "outputPath": "assets/scenes/s06_maa_arunima_talk.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/maa_ref.png",
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Soft warm afternoon home interior light, grounded hopeful amber-neutral tones",
+      "prompt": "35mm live-action Indian biographical cinema still, 16:9, ARRI Alexa anamorphic 40mm lens, shallow depth of field. Exact same faces and hair as maa_ref.png and arunima_ref.png. Inside the warm modest Indian home living room in soft afternoon window light. Maa (from maa_ref.png in a soft cotton saree) sits closely beside Arunima on a simple wooden diwan/sofa, looking at her daughter with gentle maternal worry as she softly suggests settling down. Beside her, Arunima (from arunima_ref.png) wears a clean athletic t-shirt and track pants with one pant leg neatly tailored/rolled just below the knee revealing a sleek modern dark carbon-fiber prosthetic lower leg and athletic sneaker resting firmly on the floor. Arunima sits tall with unshakeable posture, gesturing/looking firmly upward with calm, radiant determination ('Mount Everest par jaungi'). Realistic home textures, 35mm film grain."
+    },
+    {
+      "id": "s06_prosthetic_resolve_cu",
+      "sceneRef": "scene_06_maa_talk",
+      "beat": "Close-up of Arunima's prosthetic leg & firm grip",
+      "filename": "s06_prosthetic_resolve_cu.png",
+      "outputPath": "assets/scenes/s06_prosthetic_resolve_cu.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png",
+        "assets/scenes/s06_maa_arunima_talk.png"
+      ],
+      "lightingAndPalette": "Warm afternoon window light slicing across home floor and prosthetic pylon",
+      "prompt": "35mm live-action Indian biographical cinema detail close-up, 16:9, ARRI Alexa anamorphic 50mm lens, shallow depth of field. Strictly match the face, navy-and-white tracksuit, room layout (grilled window on the left, wooden diwan sofa, wooden wall cabinet on the right), and exact prosthetic side from s06_maa_arunima_talk.png and arunima_ref.png. Grounded, dignified low-angle medium close-up inside the modest Indian home: Arunima sits alone on the wooden diwan sofa facing camera, leaning slightly forward with one athletic fist clenched firmly on her knee/sofa cushion. CRITICAL ANATOMY CONTINUITY: Her ANATOMICAL RIGHT LOWER LEG (viewer's LEFT side) has the track-pant leg rolled below the knee revealing her sleek dark carbon-fiber prosthetic lower leg and sneaker planted firmly on the floor; her ANATOMICAL LEFT LEG (viewer's RIGHT side) is completely intact inside full-length navy-and-white striped track pants with sneaker on the floor. Soft warm afternoon dust motes in the window beam from the left, pure quiet dignity and resolve, 35mm film grain."
+    },
+    {
+      "id": "s06_arunima_everest_vow",
+      "sceneRef": "scene_06_maa_talk",
+      "beat": "Arunima eyes blazing declaring 'Mount Everest par jaungi'",
+      "filename": "s06_arunima_everest_vow.png",
+      "outputPath": "assets/scenes/s06_arunima_everest_vow.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png",
+        "assets/characters/maa_ref.png"
+      ],
+      "lightingAndPalette": "Warm golden afternoon window light illuminating Arunima's resolute gaze",
+      "prompt": "35mm live-action Indian biographical cinema medium close-up still, 16:9, ARRI Alexa anamorphic 65mm lens, shallow depth of field. Exact same faces as arunima_ref.png and maa_ref.png. Over-the-shoulder angle past Maa's softly blurred cotton-saree shoulder onto Arunima's face glowing in warm afternoon window light. Arunima raises one hand slightly upward with eyes blazing with absolute conviction and calm power as she makes her vow ('Mount Everest par jaungi'). Natural skin texture, authentic emotional electricity, 35mm film grain."
+    },
+    {
+      "id": "s08_society_whisper_bokeh",
+      "sceneRef": "scene_08_comeback",
+      "beat": "Whispering neighborhood figures in soft bokeh behind calm Arunima",
+      "filename": "s08_society_whisper_bokeh.png",
+      "outputPath": "assets/scenes/s08_society_whisper_bokeh.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Crisp cool morning daylight with muted earthy Indian lane colors",
+      "prompt": "35mm live-action Indian biographical cinema medium close-up still, 16:9, ARRI Alexa anamorphic 65mm lens, strong foreground-background separation. Exact same face and ponytail as arunima_ref.png. In an Indian neighborhood courtyard lane in crisp morning daylight: in razor-sharp foreground right-third focus, Arunima's calm, dignified profile gazes steadily forward without flinching; in the heavily out-of-focus background left, two or three neighborhood bystanders stand near a doorway whispering behind their hands and casting skeptical glances. Steely unbothered composure, natural skin texture, 35mm film grain."
+    },
+    {
+      "id": "s08_society_taunt",
+      "sceneRef": "scene_08_comeback",
+      "beat": "Arunima lacing heavy mountaineering boots over prosthetic leg",
+      "filename": "s08_society_taunt.png",
+      "outputPath": "assets/scenes/s08_society_taunt.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Crisp cool morning daylight with grounded earthy courtyard shadows, sharp foreground contrast",
+      "prompt": "35mm live-action Indian biographical cinema still, 16:9, ARRI Alexa anamorphic 50mm low-angle lens, strong foreground-to-background separation. Exact same face, ponytail, and athletic build as arunima_ref.png. In a modest Indian neighborhood courtyard in crisp morning light. In the heavily out-of-focus background, two or three neighborhood figures stand whispering and watching judgmentally from a doorway. In razor-sharp foreground focus, Arunima sits on a concrete step calmly and deliberately lacing heavy-duty mountaineering boots—one heavy boot securely strapped onto her sleek modern carbon-fiber prosthetic lower leg emerging cleanly from rolled athletic track pants. Her expression is steely, composed, and unbothered, radiating quiet invincible strength. Natural skin texture, authentic Indian street textures, 35mm film grain."
+    },
+    {
+      "id": "s08_arunima_heroic_stand",
+      "sceneRef": "scene_08_comeback",
+      "beat": "Low-angle heroic stand-up portrait ('Sabse bada hathiyaar banaungi')",
+      "filename": "s08_arunima_heroic_stand.png",
+      "outputPath": "assets/scenes/s08_arunima_heroic_stand.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Crisp morning daylight with heroic low-angle sky backlight",
+      "prompt": "35mm live-action Indian biographical cinema heroic low-angle portrait, 16:9, ARRI Alexa anamorphic 35mm lens, shallow depth of field. Exact same face, ponytail, and athletic build as arunima_ref.png. Low-angle medium-wide shot looking slightly upward at Arunima standing tall and fearless in the morning courtyard with a mountaineering backpack strapped over her shoulders, rolled track pant subtly showing her sleek carbon-fiber prosthetic lower leg in heavy mountaineering boot planted firmly on stone. Chin high, fierce fire in her eyes ('Sabse bada hathiyaar banaungi!'), crisp sky and morning sun halo behind her. Authentic 35mm film grain."
+    },
+    {
+      "id": "s10_arunima_summit_smile",
+      "sceneRef": "scene_10_summit",
+      "beat": "Triumphant Arunima smiling tearfully on Mount Everest summit ridge",
+      "filename": "s10_arunima_summit_smile.png",
+      "outputPath": "assets/scenes/s10_arunima_summit_smile.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png"
+      ],
+      "lightingAndPalette": "Icy crisp high-altitude Himalayan snow lit by glorious golden sunrise",
+      "prompt": "35mm live-action Indian biographical cinema triumph portrait, 16:9, ARRI Alexa anamorphic 50mm lens, shallow depth of field. Exact same face as arunima_ref.png. Medium close-up of triumphant Arunima standing atop the sunlit snow-covered summit ridge of Mount Everest in a heavy insulated red-orange mountaineering down parka and thermal hood, snow goggles pushed up onto her forehead, windblown dark hair strands, frost-kissed natural cheeks with realistic skin texture, smiling radiantly through tears of pure victory against vast sunlit Himalayan peaks and golden clouds above. Pure cinematic triumph, zero CGI gloss, 35mm film grain."
+    },
+    {
+      "id": "s10_maa_proud_tears",
+      "sceneRef": "scene_10_summit",
+      "beat": "Maa looking up in golden light with proud overflowing tears",
+      "filename": "s10_maa_proud_tears.png",
+      "outputPath": "assets/scenes/s10_maa_proud_tears.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/maa_ref.png"
+      ],
+      "lightingAndPalette": "Luminous warm golden-hour home sunlight, soft nostalgic glow",
+      "prompt": "35mm live-action Indian biographical cinema emotional close-up still, 16:9, ARRI Alexa anamorphic 65mm lens, shallow depth of field. Exact same face, hair bun, bindi, and cotton saree as maa_ref.png. Warm golden-hour close-up of Maa standing near the sunlit home window/veranda, hands pressed gently together in heartfelt gratitude, gazing slightly upward with a radiant, trembling smile and proud happy tears glistening on her cheeks as if hearing her daughter's voice from the summit ('Dekh maa, aakhir teri beti is oonchai par pahunch hi gayi'). Natural skin texture, deeply moving Indian cinema realism, 35mm film grain."
+    },
+    {
+      "id": "s10_summit_callback",
+      "sceneRef": "scene_10_summit",
+      "beat": "Warm emotional split-frame callback uniting Arunima at summit & Maa at home",
+      "filename": "s10_summit_callback.png",
+      "outputPath": "assets/scenes/s10_summit_callback.png",
+      "aspectRatio": "16:9",
+      "targetResolution": "1920x1080",
+      "referenceImages": [
+        "assets/characters/arunima_ref.png",
+        "assets/characters/maa_ref.png"
+      ],
+      "lightingAndPalette": "Icy crisp Himalayan golden sunrise paired with warm glowing amber home light callback",
+      "prompt": "35mm live-action Indian biographical cinema finale still, 16:9, ARRI Alexa anamorphic lens, luminous golden-hour cinema grading. Exact same faces as arunima_ref.png and maa_ref.png. An emotionally transcendent 16:9 cinematic split-frame callback composition: On the left two-thirds of the frame, triumphant Arunima (from arunima_ref.png) stands atop the sunlit snowy ridge of Mount Everest wearing a heavy red-orange mountaineering down parka with snow goggles pushed up on her forehead, frost-kissed natural cheeks, windblown hair, smiling radiantly with tears of pure victory against vast Himalayan peaks glowing in golden sunrise light. On the right third separated by a soft luminous warm cinema frame edge, Maa (from maa_ref.png) stands in warm golden home light with her hands pressed together in emotional gratitude and proud, overflowing happy tears looking upward as if feeling her daughter's triumph ('Dekh maa, aakhir teri beti is oonchai par pahunch hi gayi'). Realistic skin texture, zero plastic gloss, unforgettable biographical cinema ending."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Node / Remotion build caches
+video-studio/node_modules/
+video-studio/public/assets/
+video-studio/build/
+video-studio/.remotion/
+
+# >100MB master WAV (uploaded to GitHub Release `assets-v1` for cloud workflow)
+Class 6 normalised .WAV
+
+# Temp outputs & Python caches
+output/_*
+output/*.mp4
+**/__pycache__/
+*.pyc

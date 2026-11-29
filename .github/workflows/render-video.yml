@@ -1,0 +1,136 @@
+name: Render Arunima Act 1080p (20x Parallel Matrix)
+
+on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: "GitHub Release tag containing 'Class 6 normalised .WAV'"
+        required: false
+        default: "assets-v1"
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: video-studio/package-lock.json
+
+      - name: Install Remotion dependencies
+        working-directory: video-studio
+        run: npm ci
+
+      - name: Prepare & verify assets and cues.json
+        working-directory: video-studio
+        run: node scripts/prepare_assets.mjs --strict
+
+      - name: Build Remotion bundle once
+        working-directory: video-studio
+        run: npx remotion bundle src/index.ts --out-dir=build
+
+      - name: Upload Remotion bundle artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: remotion-bundle
+          path: video-studio/build
+          retention-days: 1
+
+  render-chunk:
+    needs: bundle
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            video-studio/package.json
+            video-studio/package-lock.json
+            video-studio/remotion.config.ts
+            video-studio/scripts
+            video-studio/src/generated/cues.json
+
+      - name: Setup Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: video-studio/package-lock.json
+
+      - name: Install Remotion CLI
+        working-directory: video-studio
+        run: npm ci
+
+      - name: Ensure browser available
+        working-directory: video-studio
+        run: |
+          if [ ! -x /usr/bin/google-chrome ]; then
+            npx remotion browser ensure
+          fi
+
+      - name: Download Remotion bundle
+        uses: actions/download-artifact@v4
+        with:
+          name: remotion-bundle
+          path: video-studio/build
+
+      - name: Render chunk ${{ matrix.chunk }}
+        working-directory: video-studio
+        run: |
+          mkdir -p chunks
+          CHUNK_PADDED=$(printf "%02d" ${{ matrix.chunk }})
+          node scripts/render_chunk.mjs ${{ matrix.chunk }} 20 build "chunks/chunk_${CHUNK_PADDED}.mp4"
+
+      - name: Upload rendered chunk
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: video-studio/chunks/chunk_*.mp4
+          retention-days: 1
+
+  merge-and-mux:
+    needs: render-chunk
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Download all rendered chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          merge-multiple: true
+          path: chunks
+
+      - name: Download master WAV from release
+        run: |
+          TAG="${{ github.event.inputs.release_tag || 'assets-v1' }}"
+          gh release download "$TAG" --repo "${{ github.repository }}" --pattern "Class 6 normalised .WAV" --dir .
+
+      - name: Concatenate video chunks and mux AAC 320kbps audio
+        run: |
+          mkdir -p output
+          ls -1 chunks/chunk_*.mp4 | sort | sed "s|^|file '$PWD/|; s|$|'|" > concat.txt
+          cat concat.txt
+          ffmpeg -y -f concat -safe 0 -i concat.txt -c copy _video_only.mp4
+          ffmpeg -y -i _video_only.mp4 -i "Class 6 normalised .WAV" \
+            -map 0:v:0 -map 1:a:0 \
+            -c:v copy -c:a aac -b:a 320k -ar 44100 -ac 2 \
+            -shortest -movflags +faststart \
+            output/Class6_Arunima_Act_1080p.mp4
+          ffprobe -v error -show_entries format=duration,size:stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate,channels,nb_frames -of json output/Class6_Arunima_Act_1080p.mp4
+
+      - name: Upload final 1080p MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Class6_Arunima_Act_1080p
+          path: output/Class6_Arunima_Act_1080p.mp4
+          retention-days: 7
