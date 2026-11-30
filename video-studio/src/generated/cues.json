@@ -12,100 +12,36 @@
       "shots": [
         {
           "startSec": 0,
-          "endSec": 9.8,
+          "endSec": 29,
           "assetType": "ai_scene",
-          "assetKey": "s01_home_packing",
+          "assetKey": "stage_room_kitchen",
           "cameraMotion": "push_in",
           "transitionIn": "dip_black"
         },
         {
-          "startSec": 9.8,
-          "endSec": 16.8,
-          "assetType": "ai_scene",
-          "assetKey": "s01_arunima_playful",
-          "cameraMotion": "pan_right",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 16.8,
-          "endSec": 22.3,
-          "assetType": "ai_scene",
-          "assetKey": "s01_maa_tiffin_cu",
-          "cameraMotion": "push_in",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 22.3,
-          "endSec": 26.8,
-          "assetType": "ai_scene",
-          "assetKey": "s01_maa_doorway_advice",
-          "cameraMotion": "pull_out",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 26.8,
-          "endSec": 41.2,
-          "assetType": "ai_scene",
-          "assetKey": "s01_home_hug",
-          "cameraMotion": "ken_burns",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 41.2,
+          "startSec": 29,
           "endSec": 58,
           "assetType": "ai_scene",
-          "assetKey": "s01_arunima_hope",
-          "cameraMotion": "drift_up",
+          "assetKey": "stage_room_doorway",
+          "cameraMotion": "pull_out",
           "transitionIn": "crossfade"
         }
       ],
       "kineticTexts": [
         {
-          "startSec": 1.9,
-          "endSec": 9,
-          "primaryText": "बेटा अरुणिमा, ध्यान से जाना… मैंने आलू पूरी रख दी है।",
-          "secondaryText": "MAA: Stay safe on the train, I packed aloo poori for you",
-          "style": "subtitle_clean",
-          "speaker": "Maa"
-        },
-        {
           "startSec": 10.1,
           "endSec": 16.2,
-          "primaryText": "अब आपकी बेटी छोटी बच्ची नहीं रही… Now I'm a National Volleyball Player!",
-          "secondaryText": "ARUNIMA: Bold dreams on her way to the interview",
+          "primaryText": "NOW I'M A NATIONAL VOLLEYBALL PLAYER!",
+          "secondaryText": "ARUNIMA SINHA • THE DREAM BEGINS",
           "style": "dialogue_punch",
-          "speaker": "Arunima"
-        },
-        {
-          "startSec": 17.2,
-          "endSec": 21.7,
-          "primaryText": "ठीक है मैडम प्लेयर, अपना ख्याल रखना और अच्छे से इंटरव्यू देना।",
-          "secondaryText": "MAA: Take care and give your best at the interview",
-          "style": "subtitle_clean",
-          "speaker": "Maa"
-        },
-        {
-          "startSec": 27.3,
-          "endSec": 35.2,
-          "primaryText": "एक प्यारी सी झप्पी दो ना! आपकी ये बेटी आपको सबसे ऊपर ले जाएगी।",
-          "secondaryText": "ARUNIMA: One day I will take you to the very top",
-          "style": "subtitle_clean",
           "speaker": "Arunima"
         },
         {
           "startSec": 35.5,
-          "endSec": 40.7,
-          "primaryText": "मेडल लेने मेरी इमोशनल माँ आएगी स्टेज पर… रोते-रोते!",
-          "secondaryText": "ARUNIMA: Teasing her mother with pride",
+          "endSec": 41.5,
+          "primaryText": "एक दिन सबसे ऊपर ले जाऊँगी!",
+          "secondaryText": "A DAUGHTER'S PROMISE",
           "style": "dialogue_punch",
-          "speaker": "Arunima"
-        },
-        {
-          "startSec": 46.8,
-          "endSec": 54,
-          "primaryText": "हे भगवान जी, जॉब भी लग जाए और मैं खेल भी पाऊँ!",
-          "secondaryText": "ARUNIMA'S PRAYER: Both duty and her love for sport",
-          "style": "subtitle_clean",
           "speaker": "Arunima"
         }
       ]
@@ -151,16 +87,9 @@
           "style": "title_slam"
         },
         {
-          "startSec": 77,
-          "endSec": 90,
-          "primaryText": "बावरे से मन की देखो बावरी हैं बातें",
-          "secondaryText": "A young champion chasing her future",
-          "style": "subtitle_clean"
-        },
-        {
           "startSec": 103.6,
           "endSec": 122.5,
-          "primaryText": "बावरे नज़ारों को तकना… बावरा मन देखने चला एक सपना",
+          "primaryText": "बावरा मन देखने चला एक सपना",
           "secondaryText": "Unaware of the storm waiting in the dark",
           "style": "subtitle_clean"
         }
@@ -194,34 +123,18 @@
       ],
       "kineticTexts": [
         {
-          "startSec": 136.2,
-          "endSec": 141.5,
-          "primaryText": "आज की तुम्हारी प्रैक्टिस कैसी हुई? — अरे, आज तो बहुत मज़ा आया!",
-          "secondaryText": "FLASHBACK: Memories on the Padmavati Express",
-          "style": "subtitle_clean"
-        },
-        {
           "startSec": 142.2,
           "endSec": 152.8,
-          "primaryText": "ऐ चल निकाल! जो भी तेरे पास है सब कुछ निकाल!",
-          "secondaryText": "ROBBERS AMBUSH THE SLEEPER COACH",
-          "style": "dialogue_punch",
-          "speaker": "Robbers"
-        },
-        {
-          "startSec": 153.4,
-          "endSec": 159.4,
-          "primaryText": "इसके गले में सोने की चेन है! — मेरे पास कुछ नहीं है, छोड़ दो मुझे!",
-          "secondaryText": "Arunima refuses to surrender",
-          "style": "subtitle_clean"
+          "primaryText": "PADMAVATI EXPRESS • 11 APRIL 2011",
+          "secondaryText": "THE FATEFUL JOURNEY",
+          "style": "title_slam"
         },
         {
           "startSec": 165.8,
-          "endSec": 171.2,
-          "primaryText": "तूने मुझे थप्पड़ मारा?! फेंक दे इसे ट्रेन के नीचे!",
+          "endSec": 171.5,
+          "primaryText": "फेंक दे इसे ट्रेन के नीचे!",
           "secondaryText": "THE FATAL NIGHT ON THE TRACKS",
-          "style": "dialogue_punch",
-          "speaker": "Robber"
+          "style": "dialogue_punch"
         }
       ]
     },
@@ -234,15 +147,15 @@
       "shots": [
         {
           "startSec": 172,
-          "endSec": 179,
+          "endSec": 182,
           "assetType": "ai_scene",
           "assetKey": "s03_train_fall_silhouette",
           "cameraMotion": "dramatic_zoom",
           "transitionIn": "cut"
         },
         {
-          "startSec": 179,
-          "endSec": 197,
+          "startSec": 182,
+          "endSec": 206,
           "assetType": "yt_clip",
           "assetKey": "tracks_fast_01",
           "cameraMotion": "steady",
@@ -250,33 +163,27 @@
           "transitionIn": "whip"
         },
         {
-          "startSec": 197,
-          "endSec": 213,
-          "assetType": "ai_scene",
-          "assetKey": "s03_accident_tracks_aftermath",
-          "cameraMotion": "pull_out",
-          "transitionIn": "dip_black"
-        },
-        {
-          "startSec": 213,
+          "startSec": 206,
           "endSec": 230,
-          "assetType": "ai_scene",
-          "assetKey": "s03_injured_arunima_tracks",
-          "cameraMotion": "push_in",
-          "transitionIn": "crossfade"
+          "assetType": "yt_clip",
+          "assetKey": "train_night_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
+          "transitionIn": "dip_black"
         },
         {
           "startSec": 230,
           "endSec": 246,
-          "assetType": "ai_scene",
-          "assetKey": "s03_rescue_lantern_dawn",
-          "cameraMotion": "ken_burns",
+          "assetType": "yt_clip",
+          "assetKey": "tracks_fast_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 3,
           "transitionIn": "crossfade"
         }
       ],
       "kineticTexts": [
         {
-          "startSec": 214,
+          "startSec": 212,
           "endSec": 228.5,
           "primaryText": "रात भर पटरियों पर घायल पड़ी रही… पर हौसला नहीं टूटा।",
           "secondaryText": "11 APRIL 2011 • INJURED BESIDE THE TRACKS",
@@ -288,39 +195,40 @@
       "id": "scene_05_arunima_pictures",
       "startSec": 246,
       "endSec": 290,
-      "mode": "ai_convo",
+      "mode": "hybrid",
       "mood": "training_grit",
       "shots": [
         {
           "startSec": 246,
-          "endSec": 259,
+          "endSec": 258,
           "assetType": "ai_scene",
           "assetKey": "arunima_real_04",
           "cameraMotion": "push_in",
           "transitionIn": "dip_black"
         },
         {
-          "startSec": 259,
+          "startSec": 258,
           "endSec": 270,
+          "assetType": "yt_clip",
+          "assetKey": "arunima_real_clip_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
+          "transitionIn": "crossfade"
+        },
+        {
+          "startSec": 270,
+          "endSec": 280,
           "assetType": "ai_scene",
           "assetKey": "arunima_real_01",
           "cameraMotion": "ken_burns",
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 270,
-          "endSec": 280.5,
+          "startSec": 280,
+          "endSec": 290,
           "assetType": "ai_scene",
           "assetKey": "arunima_real_05",
           "cameraMotion": "push_in",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 280.5,
-          "endSec": 290,
-          "assetType": "ai_scene",
-          "assetKey": "arunima_real_06",
-          "cameraMotion": "pull_out",
           "transitionIn": "crossfade"
         }
       ],
@@ -331,22 +239,6 @@
           "primaryText": "7-TIME NATIONAL LEVEL VOLLEYBALL CHAMPION",
           "secondaryText": "यह कहानी है अरुणिमा सिन्हा की",
           "style": "title_slam"
-        },
-        {
-          "startSec": 259.2,
-          "endSec": 266,
-          "primaryText": "वो India की Best Volleyball Player बनना चाहती थी… हाँ, बनना चाहती थी।",
-          "secondaryText": "NARRATOR",
-          "style": "subtitle_clean",
-          "speaker": "Narrator"
-        },
-        {
-          "startSec": 267,
-          "endSec": 275.5,
-          "primaryText": "अब इन्हें अपनी पूरी ज़िन्दगी इस Wheelchair के सहारे गुज़ारनी पड़ेगी।",
-          "secondaryText": "DOCTOR: She will never walk again",
-          "style": "subtitle_clean",
-          "speaker": "Doctor"
         },
         {
           "startSec": 276,
@@ -367,26 +259,29 @@
       "shots": [
         {
           "startSec": 290,
-          "endSec": 320,
-          "assetType": "ai_scene",
-          "assetKey": "s05_crutches_hospital_corridor",
+          "endSec": 318,
+          "assetType": "yt_clip",
+          "assetKey": "crutches_walk_02",
           "cameraMotion": "push_in",
+          "clipStartSec": 0,
           "transitionIn": "dip_black"
         },
         {
-          "startSec": 320,
-          "endSec": 351,
-          "assetType": "ai_scene",
-          "assetKey": "s05_crutches_dawn_courtyard",
-          "cameraMotion": "ken_burns",
+          "startSec": 318,
+          "endSec": 350,
+          "assetType": "yt_clip",
+          "assetKey": "poetry_dark_01",
+          "cameraMotion": "steady",
+          "clipStartSec": 0,
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 351,
+          "startSec": 350,
           "endSec": 382,
-          "assetType": "ai_scene",
-          "assetKey": "s05_crutches_storm_stand",
-          "cameraMotion": "pull_out",
+          "assetType": "yt_clip",
+          "assetKey": "crutches_walk_02",
+          "cameraMotion": "steady",
+          "clipStartSec": 4,
           "transitionIn": "crossfade"
         }
       ],
@@ -444,61 +339,21 @@
       "shots": [
         {
           "startSec": 382,
-          "endSec": 390,
-          "assetType": "ai_scene",
-          "assetKey": "s04_hospital_doctor",
-          "cameraMotion": "pull_out",
-          "transitionIn": "dip_black"
-        },
-        {
-          "startSec": 390,
-          "endSec": 397,
-          "assetType": "ai_scene",
-          "assetKey": "s04_doctor_gentle_news",
-          "cameraMotion": "push_in",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 397,
-          "endSec": 403.5,
-          "assetType": "ai_scene",
-          "assetKey": "s04_maa_weeping_bedside",
-          "cameraMotion": "push_in",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 403.5,
           "endSec": 410,
           "assetType": "ai_scene",
-          "assetKey": "s04_arunima_fierce",
-          "cameraMotion": "dramatic_zoom",
-          "transitionIn": "cut"
+          "assetKey": "stage_hospital_empty",
+          "cameraMotion": "push_in",
+          "transitionIn": "dip_black"
         }
       ],
       "kineticTexts": [
         {
-          "startSec": 384.4,
-          "endSec": 392,
-          "primaryText": "बेटा आरू… अब तुझे शादी कर लेना चाहिए। हमारे बाद तुझे कौन संभालेगा?",
-          "secondaryText": "MAA: Worried for her daughter's future",
-          "style": "subtitle_clean",
-          "speaker": "Maa"
-        },
-        {
           "startSec": 392.8,
-          "endSec": 399.1,
-          "primaryText": "नहीं माँ, अभी तो मैंने बस चलना सीखा है… बहुत कुछ हासिल करना है!",
-          "secondaryText": "ARUNIMA: Rising from the hospital bed",
+          "endSec": 399.5,
+          "primaryText": "अभी तो मैंने बस चलना सीखा है… बहुत कुछ हासिल करना है!",
+          "secondaryText": "THE HOSPITAL RECOVERY",
           "style": "subtitle_clean",
           "speaker": "Arunima"
-        },
-        {
-          "startSec": 399.5,
-          "endSec": 403.5,
-          "primaryText": "अब क्या Mount Everest चढ़ेगी?!",
-          "secondaryText": "MAA",
-          "style": "subtitle_clean",
-          "speaker": "Maa"
         },
         {
           "startSec": 404,
@@ -563,25 +418,11 @@
           "style": "title_slam"
         },
         {
-          "startSec": 429.8,
-          "endSec": 445.5,
-          "primaryText": "मैं तो बादलों से दूर जाऊँगी… अपना ही सुर पाऊँगी",
-          "secondaryText": "GRUELING TRAINING UNDER BACHENDRI PAL",
-          "style": "subtitle_clean"
-        },
-        {
           "startSec": 456,
           "endSec": 476,
           "primaryText": "एक ज़िन्दगी मेरी, सौ ख्वाहिशें!",
           "secondaryText": "SAU KHWAHISHEIN • RELENTLESS GRIT",
           "style": "title_slam"
-        },
-        {
-          "startSec": 478,
-          "endSec": 489.5,
-          "primaryText": "मैं जीना, मैं जीना, मैं पूरी तरह!",
-          "secondaryText": "Turning every scar into strength",
-          "style": "subtitle_clean"
         }
       ]
     },
@@ -594,25 +435,9 @@
       "shots": [
         {
           "startSec": 490,
-          "endSec": 508,
-          "assetType": "ai_scene",
-          "assetKey": "s08_dont_give_up_still",
-          "cameraMotion": "push_in",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 508,
-          "endSec": 524,
-          "assetType": "ai_scene",
-          "assetKey": "s08_arunima_heroic_stand",
-          "cameraMotion": "dramatic_zoom",
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 524,
           "endSec": 540,
           "assetType": "ai_scene",
-          "assetKey": "s08_dont_give_up_summit_gaze",
+          "assetKey": "stage_dont_give_up_peak",
           "cameraMotion": "push_in",
           "transitionIn": "crossfade"
         }
@@ -632,14 +457,6 @@
           "secondaryText": "ARUNIMA: Fearless answer to every doubter",
           "style": "dialogue_punch",
           "speaker": "Arunima"
-        },
-        {
-          "startSec": 513,
-          "endSec": 527.1,
-          "primaryText": "चूड़ियाँ पहनने वाली भी Everest चढ़ने लगीं! अब दूसरा पैर भी कटा के आएगी…",
-          "secondaryText": "SOCIETY'S MOCKERY • SILENCED BY COURAGE",
-          "style": "subtitle_clean",
-          "speaker": "Taunters"
         },
         {
           "startSec": 528.2,
@@ -731,10 +548,9 @@
         {
           "startSec": 597.2,
           "endSec": 602.4,
-          "primaryText": "और मिल गई मुझे वो ज़िन्दगी, जिसके मैंने कभी सपने देखे थे।",
-          "secondaryText": "PADMA SHRI ARUNIMA SINHA • JAI HIND",
-          "style": "poetry_hero",
-          "speaker": "Arunima"
+          "primaryText": "PADMA SHRI ARUNIMA SINHA • JAI HIND",
+          "secondaryText": "और मिल गई मुझे वो ज़िन्दगी, जिसके मैंने कभी सपने देखे थे।",
+          "style": "poetry_hero"
         }
       ]
     }

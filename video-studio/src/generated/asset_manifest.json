@@ -350,6 +350,66 @@
   "assets/scenes/s10_summit_callback.png": {
     "path": "assets/scenes/s10_summit_callback.png"
   },
+  "stage_dont_give_up_peak": {
+    "path": "assets/scenes/stage_dont_give_up_peak.png"
+  },
+  "stage_dont_give_up_peak.png": {
+    "path": "assets/scenes/stage_dont_give_up_peak.png"
+  },
+  "assets/scenes/stage_dont_give_up_peak.png": {
+    "path": "assets/scenes/stage_dont_give_up_peak.png"
+  },
+  "stage_hospital_empty": {
+    "path": "assets/scenes/stage_hospital_empty.png"
+  },
+  "stage_hospital_empty.png": {
+    "path": "assets/scenes/stage_hospital_empty.png"
+  },
+  "assets/scenes/stage_hospital_empty.png": {
+    "path": "assets/scenes/stage_hospital_empty.png"
+  },
+  "stage_room_doorway": {
+    "path": "assets/scenes/stage_room_doorway.png"
+  },
+  "stage_room_doorway.png": {
+    "path": "assets/scenes/stage_room_doorway.png"
+  },
+  "assets/scenes/stage_room_doorway.png": {
+    "path": "assets/scenes/stage_room_doorway.png"
+  },
+  "stage_room_kitchen": {
+    "path": "assets/scenes/stage_room_kitchen.png"
+  },
+  "stage_room_kitchen.png": {
+    "path": "assets/scenes/stage_room_kitchen.png"
+  },
+  "assets/scenes/stage_room_kitchen.png": {
+    "path": "assets/scenes/stage_room_kitchen.png"
+  },
+  "arunima_real_clip_01": {
+    "path": "assets/yt_clips/arunima_real_clip_01.mp4",
+    "durationFrames": 750
+  },
+  "arunima_real_clip_01.mp4": {
+    "path": "assets/yt_clips/arunima_real_clip_01.mp4",
+    "durationFrames": 750
+  },
+  "assets/yt_clips/arunima_real_clip_01.mp4": {
+    "path": "assets/yt_clips/arunima_real_clip_01.mp4",
+    "durationFrames": 750
+  },
+  "crutches_walk_02": {
+    "path": "assets/yt_clips/crutches_walk_02.mp4",
+    "durationFrames": 840
+  },
+  "crutches_walk_02.mp4": {
+    "path": "assets/yt_clips/crutches_walk_02.mp4",
+    "durationFrames": 840
+  },
+  "assets/yt_clips/crutches_walk_02.mp4": {
+    "path": "assets/yt_clips/crutches_walk_02.mp4",
+    "durationFrames": 840
+  },
   "everest_blizzard_01": {
     "path": "assets/yt_clips/everest_blizzard_01.mp4",
     "durationFrames": 1050
