@@ -117,7 +117,8 @@ jobs:
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg
           TAG="${{ github.event.inputs.release_tag || 'assets-v1' }}"
-          gh release download "$TAG" --repo "${{ github.repository }}" --pattern "Class 6 normalised .WAV" --dir .
+          gh release download "$TAG" --repo "${{ github.repository }}" --pattern "Class.6.normalised.WAV" --dir .
+          mv "Class.6.normalised.WAV" "Class 6 normalised .WAV"
 
       - name: Concatenate video chunks and mux AAC 320kbps audio
         run: |
