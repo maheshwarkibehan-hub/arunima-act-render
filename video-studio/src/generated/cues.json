@@ -27,24 +27,7 @@
           "transitionIn": "crossfade"
         }
       ],
-      "kineticTexts": [
-        {
-          "startSec": 10.1,
-          "endSec": 16.2,
-          "primaryText": "NOW I'M A NATIONAL VOLLEYBALL PLAYER!",
-          "secondaryText": "ARUNIMA SINHA • THE DREAM BEGINS",
-          "style": "dialogue_punch",
-          "speaker": "Arunima"
-        },
-        {
-          "startSec": 35.5,
-          "endSec": 41.5,
-          "primaryText": "एक दिन सबसे ऊपर ले जाऊँगी!",
-          "secondaryText": "A DAUGHTER'S PROMISE",
-          "style": "dialogue_punch",
-          "speaker": "Arunima"
-        }
-      ]
+      "kineticTexts": []
     },
     {
       "id": "scene_02_geometric_pattern",
@@ -78,22 +61,7 @@
           "transitionIn": "crossfade"
         }
       ],
-      "kineticTexts": [
-        {
-          "startSec": 60.5,
-          "endSec": 68.5,
-          "primaryText": "बावरा मन देखने चला एक सपना",
-          "secondaryText": "11 APRIL 2011 • DREAMS IN MOTION",
-          "style": "title_slam"
-        },
-        {
-          "startSec": 103.6,
-          "endSec": 122.5,
-          "primaryText": "बावरा मन देखने चला एक सपना",
-          "secondaryText": "Unaware of the storm waiting in the dark",
-          "style": "subtitle_clean"
-        }
-      ]
+      "kineticTexts": []
     },
     {
       "id": "scene_03_moving_scenery",
@@ -121,22 +89,7 @@
           "transitionIn": "crossfade"
         }
       ],
-      "kineticTexts": [
-        {
-          "startSec": 142.2,
-          "endSec": 152.8,
-          "primaryText": "PADMAVATI EXPRESS • 11 APRIL 2011",
-          "secondaryText": "THE FATEFUL JOURNEY",
-          "style": "title_slam"
-        },
-        {
-          "startSec": 165.8,
-          "endSec": 171.5,
-          "primaryText": "फेंक दे इसे ट्रेन के नीचे!",
-          "secondaryText": "THE FATAL NIGHT ON THE TRACKS",
-          "style": "dialogue_punch"
-        }
-      ]
+      "kineticTexts": []
     },
     {
       "id": "scene_04_train_accident",
@@ -181,15 +134,7 @@
           "transitionIn": "crossfade"
         }
       ],
-      "kineticTexts": [
-        {
-          "startSec": 212,
-          "endSec": 228.5,
-          "primaryText": "रात भर पटरियों पर घायल पड़ी रही… पर हौसला नहीं टूटा।",
-          "secondaryText": "11 APRIL 2011 • INJURED BESIDE THE TRACKS",
-          "style": "subtitle_clean"
-        }
-      ]
+      "kineticTexts": []
     },
     {
       "id": "scene_05_arunima_pictures",
@@ -232,23 +177,7 @@
           "transitionIn": "crossfade"
         }
       ],
-      "kineticTexts": [
-        {
-          "startSec": 249.5,
-          "endSec": 258.5,
-          "primaryText": "7-TIME NATIONAL LEVEL VOLLEYBALL CHAMPION",
-          "secondaryText": "यह कहानी है अरुणिमा सिन्हा की",
-          "style": "title_slam"
-        },
-        {
-          "startSec": 276,
-          "endSec": 284.5,
-          "primaryText": "अभी तो मेरी पूरी ज़िन्दगी बाकी है! मुझे India को Olympic Medal दिलाना है!",
-          "secondaryText": "ARUNIMA'S DEFIANT ROAR",
-          "style": "dialogue_punch",
-          "speaker": "Arunima"
-        }
-      ]
+      "kineticTexts": []
     },
     {
       "id": "scene_06_crutches_poetry",
@@ -285,50 +214,7 @@
           "transitionIn": "crossfade"
         }
       ],
-      "kineticTexts": [
-        {
-          "startSec": 297.2,
-          "endSec": 307.2,
-          "primaryText": "तू खुद की खोज में निकल, तू किस लिए हताश है?",
-          "secondaryText": "Go forth in search of yourself — why do you despair?",
-          "style": "poetry_hero"
-        },
-        {
-          "startSec": 307.8,
-          "endSec": 320.5,
-          "primaryText": "तू चल… तेरे वजूद की समय को भी तलाश है!",
-          "secondaryText": "Walk on — even Time awaits your existence",
-          "style": "poetry_hero"
-        },
-        {
-          "startSec": 322.5,
-          "endSec": 335.5,
-          "primaryText": "जो तुझसे लिपटी बेड़ियाँ… पिघाल के बना ले इनको शस्त्र तू!",
-          "secondaryText": "Melt the chains that bind you and forge them into weapons",
-          "style": "poetry_hero"
-        },
-        {
-          "startSec": 336.3,
-          "endSec": 349.4,
-          "primaryText": "तू खुद की खोज में निकल… समय को भी तलाश है!",
-          "secondaryText": "Rise from the ashes",
-          "style": "poetry_hero"
-        },
-        {
-          "startSec": 350,
-          "endSec": 370,
-          "primaryText": "चरित्र जब पवित्र है, तो पापियों को हक़ नहीं कि लें परीक्षा तेरी!",
-          "secondaryText": "When your spirit is pure, no darkness can test your worth",
-          "style": "poetry_hero"
-        },
-        {
-          "startSec": 371.5,
-          "endSec": 381.5,
-          "primaryText": "तू चल… तेरे वजूद की समय को भी तलाश है!",
-          "secondaryText": "History is waiting",
-          "style": "poetry_hero"
-        }
-      ]
+      "kineticTexts": []
     },
     {
       "id": "scene_07_hospital_room",
@@ -346,24 +232,7 @@
           "transitionIn": "dip_black"
         }
       ],
-      "kineticTexts": [
-        {
-          "startSec": 392.8,
-          "endSec": 399.5,
-          "primaryText": "अभी तो मैंने बस चलना सीखा है… बहुत कुछ हासिल करना है!",
-          "secondaryText": "THE HOSPITAL RECOVERY",
-          "style": "subtitle_clean",
-          "speaker": "Arunima"
-        },
-        {
-          "startSec": 404,
-          "endSec": 409.6,
-          "primaryText": "मैं इस दुनिया के सबसे ऊँचे पहाड़, Mount Everest पर जाऊँगी!",
-          "secondaryText": "THE IMPOSSIBLE VOW",
-          "style": "dialogue_punch",
-          "speaker": "Arunima"
-        }
-      ]
+      "kineticTexts": []
     },
     {
       "id": "scene_08_everest_training",
@@ -374,7 +243,7 @@
       "shots": [
         {
           "startSec": 410,
-          "endSec": 429.5,
+          "endSec": 435,
           "assetType": "yt_clip",
           "assetKey": "everest_reveal_01",
           "cameraMotion": "push_in",
@@ -382,17 +251,8 @@
           "transitionIn": "dip_black"
         },
         {
-          "startSec": 429.5,
-          "endSec": 451,
-          "assetType": "yt_clip",
-          "assetKey": "training_run_01",
-          "cameraMotion": "push_in",
-          "clipStartSec": 0,
-          "transitionIn": "crossfade"
-        },
-        {
-          "startSec": 451,
-          "endSec": 472,
+          "startSec": 435,
+          "endSec": 460,
           "assetType": "yt_clip",
           "assetKey": "training_climb_01",
           "cameraMotion": "steady",
@@ -400,31 +260,16 @@
           "transitionIn": "crossfade"
         },
         {
-          "startSec": 472,
+          "startSec": 460,
           "endSec": 490,
           "assetType": "yt_clip",
-          "assetKey": "training_run_01",
-          "cameraMotion": "steady",
-          "clipStartSec": 2,
+          "assetKey": "everest_ridge_01",
+          "cameraMotion": "push_in",
+          "clipStartSec": 0,
           "transitionIn": "crossfade"
         }
       ],
-      "kineticTexts": [
-        {
-          "startSec": 413,
-          "endSec": 422,
-          "primaryText": "MOUNT EVEREST • 8,848 METERS",
-          "secondaryText": "और इस तरह सबसे कठिन सफ़र की शुरुआत हुई",
-          "style": "title_slam"
-        },
-        {
-          "startSec": 456,
-          "endSec": 476,
-          "primaryText": "एक ज़िन्दगी मेरी, सौ ख्वाहिशें!",
-          "secondaryText": "SAU KHWAHISHEIN • RELENTLESS GRIT",
-          "style": "title_slam"
-        }
-      ]
+      "kineticTexts": []
     },
     {
       "id": "scene_09_dont_give_up",
@@ -442,30 +287,7 @@
           "transitionIn": "crossfade"
         }
       ],
-      "kineticTexts": [
-        {
-          "startSec": 490.5,
-          "endSec": 500.5,
-          "primaryText": "DON'T GIVE UP",
-          "secondaryText": "UNBREAKABLE WILL • UNSTOPPABLE SPIRIT",
-          "style": "title_slam"
-        },
-        {
-          "startSec": 501.4,
-          "endSec": 511.8,
-          "primaryText": "जिस कटे हुए पैर को लोग कमज़ोरी समझते हैं… उसी को अपना सबसे बड़ा हथियार बनाऊँगी!",
-          "secondaryText": "ARUNIMA: Fearless answer to every doubter",
-          "style": "dialogue_punch",
-          "speaker": "Arunima"
-        },
-        {
-          "startSec": 528.2,
-          "endSec": 539.5,
-          "primaryText": "DON'T GIVE UP — माना कि मुश्किल है सफ़र!",
-          "secondaryText": "EVERY STEP TOWARD THE SUMMIT",
-          "style": "poetry_hero"
-        }
-      ]
+      "kineticTexts": []
     },
     {
       "id": "scene_10_everest_climb",
@@ -502,30 +324,7 @@
           "transitionIn": "crossfade"
         }
       ],
-      "kineticTexts": [
-        {
-          "startSec": 541.8,
-          "endSec": 558.6,
-          "primaryText": "कदम कदम मिलाये जा, गगन गगन झुकाये जा — अब उठ ज़रा, तू जा!",
-          "secondaryText": "INTO THE DEATH ZONE • ABOVE 8,000 METERS",
-          "style": "dialogue_punch"
-        },
-        {
-          "startSec": 559,
-          "endSec": 587.5,
-          "primaryText": "डरना तू बंदेया, रुकना तू बंदेया, राह पे चल बंदेया!",
-          "secondaryText": "21 MAY 2013 • FINAL SUMMIT PUSH",
-          "style": "title_slam"
-        },
-        {
-          "startSec": 588.9,
-          "endSec": 596.5,
-          "primaryText": "देख माँ, आखिर तेरी बेटी इस ऊँचाई पर पहुँच ही गई!",
-          "secondaryText": "FIRST FEMALE AMPUTEE TO CONQUER MOUNT EVEREST",
-          "style": "dialogue_punch",
-          "speaker": "Arunima"
-        }
-      ]
+      "kineticTexts": []
     },
     {
       "id": "scene_11_indian_flag",
@@ -544,15 +343,7 @@
           "transitionIn": "crossfade"
         }
       ],
-      "kineticTexts": [
-        {
-          "startSec": 597.2,
-          "endSec": 602.4,
-          "primaryText": "PADMA SHRI ARUNIMA SINHA • JAI HIND",
-          "secondaryText": "और मिल गई मुझे वो ज़िन्दगी, जिसके मैंने कभी सपने देखे थे।",
-          "style": "poetry_hero"
-        }
-      ]
+      "kineticTexts": []
     }
   ]
 }
